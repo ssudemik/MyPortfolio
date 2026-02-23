@@ -9,7 +9,13 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
 </head>
 <body>
-    <header>
+    <div class="menu-toggle" id="menuToggle">
+        <i class="fas fa-bars"></i>
+    </div>
+
+    <!-- Overlay (menü açıkken arka planı karartmak için) -->
+    <div class="overlay" id="overlay"></div>
+    <header id="sidebar">
         <nav>
             <ul id="nav-links">
                 <li><a href="#overview">Overview</a></li>
@@ -39,10 +45,10 @@
                 <p>
                     Hi, I am Sude Emik and I am 22 years old, a Computer Engineer.
                     I graduated with honors from Fenerbahçe University and continued my education in Aviation Management at Anadolu University.
-                    I have a strong passion for software development and and enjoy exploring new technologies and creating innovative projects.
+                    I have a strong passion for software development and enjoy exploring new technologies and creating innovative projects.
                     To make an impact on a global scale, I place great emphasis on learning new languages.
                     With strong communication skills and a quick learning ability, I effectively complete tasks and easily adapt to teamwork.
-                    Additionally, I have a interest in human psychology and enjoy observing and learning about this field.
+                    Additionally, I have an interest in human psychology and enjoy observing and learning about this field.
                 </p>
             </div>
         </section>
@@ -70,12 +76,10 @@
                         </ul>
                     </div>
                     <div>
-
                         <div class="education-box">
                             <h3>Anadolu University</h3>
                             <p class="date">2024 - Present</p>
                             <p>First-Year Student, Aviation Management Department</p>
-
                         </div>
                         <br />
                         <br />
@@ -84,7 +88,6 @@
                             <h3>Şişli Anadolu High School</h3>
                             <p class="date">2015 - 2019</p>
                             <p>High School Diploma</p>
-
                         </div>
                     </div>
                 </div>
@@ -98,6 +101,31 @@
                     Here are some projects and experiences that allowed me to explore and learn
                     new skills in technology and software development during my academic journey.
                 </p>
+                <div class="experiment-box-first-child">
+                    <h3>
+                        Model Bilgi İşlem - Software Developer
+                    </h3>
+                    <p>
+                        I am currently working as a Software Developer, focusing primarily on Flutter-based mobile and web applications.
+                        I develop cross-platform applications using Flutter and collaborate closely with backend teams to ensure seamless API integrations.
+                        I translate Figma design files into responsive and scalable user interfaces while maintaining design consistency.
+                        I actively work on REST API integrations, secure authentication systems (OTP, token-based authentication),
+                        and secure storage management. I collaborate with .NET backend services and use Swagger for API testing and validation.
+                        Additionally, I contribute to ERP-related modules, optimize application performance,
+                        and participate in Agile development processes within a collaborative team environment.
+                    </p>
+                    <div class="skills">
+                        <span class="flutter">Flutter</span>
+                        <span class="dart">Dart</span>
+                        <span class="dotnet">.NET</span>
+                        <span class="api">REST API</span>
+                        <span class="figma">Figma</span>
+                        <span class="git">Git</span>
+                        <span class="security">Token & Secure Storage</span>
+                    </div>
+                    <p class="date">Date: March 2025 - Present</p>
+                </div>
+
                 <div class="experiment-container">
                     <div class="experiment-box">
                         <h3>
@@ -135,8 +163,9 @@
                             <span class="datascience">MVC</span>
                             <span class="swift">SQL</span>
                         </div>
-                        <p class="date">Date: Julay - October 2023</p>
+                        <p class="date">Date: July - October 2023</p>
                     </div>
+
                     <div class="experiment-box">
                         <h3>SoftTech - Software Developer Internship</h3>
                         <p>
@@ -168,28 +197,106 @@
                             <span class="r">Teamwork</span>
                             <span class="r">Responsibility</span>
                         </div>
-                        <p class="date">Date: 2021- 2023 </p>
+                        <p class="date">Date: 2021-2023</p>
                     </div>
                 </div>
             </div>
         </section>
+
         <section id="projects">
             <div class="content">
                 <h2><i class=""></i> Projects</h2>
                 <p>
-                    These are the major projects I’ve worked on, showcasing my technical skills and passion for innovation.
+                    These are the major projects I've worked on, showcasing my technical skills and passion for innovation.
                     Each project has been a step towards building solutions for real-world problems.
                 </p>
+                <!-- MOBILE PHOTO GALLERY PROJECT -->
+
                 <div class="project-container">
                     <div class="project-box">
-                        <body>
+                        <h1>Mobile Photo Gallery App 📱🖼️</h1>
+                        <p>
+                            This project is a <strong>mobile photo gallery application</strong> developed using Flutter.
+                            The main purpose of the application is to allow users to capture photos, upload images from the gallery,
+                            display them in a dynamic list/grid structure, and delete images when needed.
+                        </p>
+
+                        <h2>Technologies Used:</h2>
+                        <ul>
+                            <li><strong>Flutter</strong>: Cross-platform mobile development framework.</li>
+                            <li><strong>Dart</strong>: Programming language used in Flutter development.</li>
+                            <li><strong>Image Picker Package</strong>: Used to capture photos via camera and select images from gallery.</li>
+                            <li><strong>State Management (setState)</strong>: For real-time UI updates.</li>
+                            <li><strong>GridView & ListView</strong>: To display images dynamically.</li>
+                        </ul>
+
+                        <h2>Core Features:</h2>
+                        <ul>
+                            <li><strong>Camera Integration:</strong> Users can take photos directly from the app. 📸</li>
+                            <li><strong>Gallery Upload:</strong> Users can select existing photos from their device gallery. 🖼️</li>
+                            <li><strong>Dynamic Image Display:</strong> Images are displayed instantly without restarting the app. 🔄</li>
+                            <li><strong>Delete Functionality:</strong> Users can remove images from the list dynamically. 🗑️</li>
+                            <li><strong>Responsive UI:</strong> Works smoothly across different screen sizes.</li>
+                        </ul>
+
+                        <h2>Project Purpose:</h2>
+                        <p>
+                            The goal of this project was to understand device permissions, camera integration,
+                            local file handling, and dynamic state management in Flutter. It focuses on creating
+                            a user-friendly mobile experience with real-time UI updates.
+                        </p>
+
+                        <p class="date">Date: 2025</p>
+                    </div>
+
+
+                    <!-- FLUTTER WEB GRID PROJECT -->
+                    <div class="project-box">
+                        <h1>Flutter Web Grid Layout Project 🌐🧩</h1>
+                        <p>
+                            This project was developed using <strong>Flutter Web</strong> and focuses on building
+                            responsive grid-based layouts for modern web applications.
+                            The application demonstrates how Flutter can be used not only for mobile apps
+                            but also for powerful and responsive web interfaces.
+                        </p>
+
+                        <h2>Technologies Used:</h2>
+                        <ul>
+                            <li><strong>Flutter Web</strong>: Used to build responsive web UI.</li>
+                            <li><strong>Dart</strong>: Core programming language.</li>
+                            <li><strong>GridView & SliverGrid</strong>: For advanced grid layouts.</li>
+                            <li><strong>MediaQuery</strong>: For responsive design handling.</li>
+                            <li><strong>Custom Widgets</strong>: Reusable UI components.</li>
+                        </ul>
+
+                        <h2>Core Features:</h2>
+                        <ul>
+                            <li><strong>Responsive Grid System:</strong> Automatically adjusts column count based on screen size. 📱💻</li>
+                            <li><strong>Dynamic Card Layout:</strong> Items displayed in modern card designs.</li>
+                            <li><strong>Adaptive UI:</strong> Different layouts for desktop and mobile views.</li>
+                            <li><strong>Performance Optimization:</strong> Efficient rendering with GridView builder.</li>
+                            <li><strong>Clean Architecture:</strong> Component-based structure.</li>
+                        </ul>
+
+                        <h2>Project Purpose:</h2>
+                        <p>
+                            The aim of this project was to explore Flutter’s web capabilities,
+                            understand responsive grid systems, and implement adaptive layouts.
+                            It demonstrates how Flutter can compete with traditional web technologies
+                            like HTML, CSS, and JavaScript in UI development.
+                        </p>
+
+                        <p class="date">Date: 2025</p>
+                    </div>
+                
+
+                        <div class="project-box">
                             <h1>Commercial Automation Management System 🚀📊</h1>
                             <p>
                                 This project is an <strong>automation management system</strong> designed to make daily business processes
                                 more efficient for companies. Users can monitor operations through the admin panel while all data is managed
                                 securely and quickly thanks to database integration.
                             </p>
-
                             <h2>Technologies Used:</h2>
                             <ul>
                                 <li><strong>ASP.NET Core MVC</strong>: A powerful framework for developing modern web applications. 💻</li>
@@ -200,7 +307,6 @@
                                 <li><strong>Bootstrap</strong>: A CSS framework for quick and easy design. 🎨</li>
                                 <li><strong>AJAX</strong>: Enables fast data exchange without page reloads. 🔄</li>
                             </ul>
-
                             <h2>Features:</h2>
                             <ul>
                                 <li><strong>User Management:</strong> Login, logout, password reset, and profile update. 🔑👤</li>
@@ -210,145 +316,283 @@
                                 <li><strong>Role-Based Authorization:</strong> Access management for different user roles. 🛡️</li>
                                 <li><strong>Database Integration:</strong> Secure data management with SQL Server. 🔐</li>
                             </ul>
-
                             <h2>Live Project:</h2>
                             <p>
-                                You can visit the live version of my project <a href="https://sudila.com.tr/Login/Index/?ReturnUrl=%2fCategory%2fIndex" target="_blank" style="color: #00BFFF;" >here</a>.
+                                You can visit the live version of my project <a href="https://sudila.com.tr/Login/Index/?ReturnUrl=%2fCategory%2fIndex" target="_blank" style="color: #00BFFF;">here</a>.
                             </p>
-
                             <h2>Test Login Details:</h2>
                             <h3>Customer Login:</h3>
                             <ul>
                                 <li><strong>Email:</strong> nurhankalkan@gmail.com</li>
                                 <li><strong>Password:</strong> 1</li>
                             </ul>
-
                             <h3>Admin Login:</h3>
                             <ul>
                                 <li><strong>Email:</strong> sudeemik@gmail.com</li>
                                 <li><strong>Password:</strong> 12</li>
                             </ul>
-                        </body>
-</html>
-<p class="date">Date: 2024</p>
+                            <p class="date">Date: 2024</p>
+                        </div>
+
+                        <div class="project-box">
+                            <h1>RazorPageDeneme Project 🚀📦</h1>
+                            <p>
+                                This project is a <strong>basic management system</strong> developed to help businesses effectively manage
+                                their product, customer, and sales processes. Users can track product inventory, manage customer information,
+                                and record sales transactions.
+                            </p>
+                            <h2>Technologies Used 🌐</h2>
+                            <ul>
+                                <li><strong>ASP.NET Core Razor Pages</strong>: A user-friendly and modern web application development framework. 💻</li>
+                                <li><strong>Entity Framework Core</strong>: ORM tool for database operations. 📂</li>
+                                <li><strong>SQL Server</strong>: A powerful database management system for securely storing data. 🗃️</li>
+                                <li><strong>Bootstrap</strong>: A CSS framework for stylish and responsive user interfaces. 🎨</li>
+                                <li><strong>JavaScript & jQuery</strong>: Tools used for dynamic user interactions. 🔄</li>
+                            </ul>
+                            <h2>Features ✨</h2>
+                            <ul>
+                                <li><strong>Product Management:</strong> Add, update, delete products, and track inventory. 📦</li>
+                                <li><strong>Customer Management:</strong> List and edit customer information. 👥</li>
+                                <li><strong>Sales Transactions:</strong> Create sales transactions and reduce stock based on sales. 🛒</li>
+                                <li><strong>Stock Update:</strong> Automatic stock update after a sale. 🔢</li>
+                                <li><strong>Responsive Design:</strong> Works seamlessly across all devices. 📱💻</li>
+                            </ul>
+                            <p class="date">Date: 2024</p>
+                        </div>
+
+                        <div class="project-box">
+                            <h1>Heart Rate Monitor Project 🚀❤️</h1>
+                            <p>
+                                This project aims to measure heart rate using an <strong>ESP32 microcontroller</strong> and a <strong>Pulse Sensor</strong>.
+                                The project uses an ESP32 development board and the Blynk platform to collect and monitor heart rate data in real-time.
+                            </p>
+                            <h2>Tools Used in the Project:</h2>
+                            <ul>
+                                <li><strong>ESP32 Development Board</strong></li>
+                                <li><strong>Pulse Sensor (Heart Rate Sensor)</strong></li>
+                                <li><strong>Breadboard</strong></li>
+                                <li><strong>Jumper Wires</strong></li>
+                                <li><strong>USB Cable</strong></li>
+                                <li><strong>Blynk App</strong></li>
+                            </ul>
+                            <h2>Project Goal:</h2>
+                            <p>
+                                The main goal of the project is to develop a system that measures an individual's heart rate and allows them
+                                to monitor the data in real-time. This system can be used as a portable, low-cost health monitoring device.
+                                It specifically aims to offer a practical solution for individuals who care about heart health, as well as athletes.
+                                The system goes beyond traditional heart rate monitor devices by utilizing IoT (Internet of Things) technologies.
+                                To achieve this, heart rate data is sent to the Blynk platform via Wi-Fi, allowing users to easily monitor their data on their smartphones.
+                                As a result, users can access heart rate data anytime, anywhere, and analyze historical data.
+                            </p>
+                            <p class="date">Date: 2023</p>
+                        </div>
+
+                        <div class="project-box">
+                            <h1>Recipe Site Project ❤️</h1>
+                            <p>
+                                This project is a simple recipe sharing website. After logging in, users can add recipes, leave comments, and rate them.
+                            </p>
+                            <h2>Tools Used in the Project:</h2>
+                            <ul>
+                                <li><strong>ASP.NET Core MVC</strong>: A powerful framework for developing modern web applications. 💻</li>
+                                <li><strong>Entity Framework Core</strong>: ORM tool for database operations. 📂</li>
+                                <li><strong>SQL Server</strong>: Reliable database management system for storing data. 🗃️</li>
+                                <li><strong>JavaScript & jQuery</strong>: Used for dynamic user interactions and data processing. 🔄</li>
+                                <li><strong>HTML5 & CSS3</strong>: Modern and responsive user interface design. 📱💻</li>
+                            </ul>
+                            <p class="date">Date: 2023</p>
+                        </div>
                     </div>
-<div class="project-box">
-    <body>
-        <h1>RazorPageDeneme Project 🚀📦</h1>
-        <p>
-            This project is a <strong>basic management system</strong> developed to help businesses effectively manage
-            their product, customer, and sales processes. Users can track product inventory, manage customer information,
-            and record sales transactions.
-        </p>
-
-        <h2>Technologies Used 🌐</h2>
-        <ul>
-            <li><strong>ASP.NET Core Razor Pages</strong>: A user-friendly and modern web application development framework. 💻</li>
-            <li><strong>Entity Framework Core</strong>: ORM tool for database operations. 📂</li>
-            <li><strong>SQL Server</strong>: A powerful database management system for securely storing data. 🗃️</li>
-            <li><strong>Bootstrap</strong>: A CSS framework for stylish and responsive user interfaces. 🎨</li>
-            <li><strong>JavaScript & jQuery</strong>: Tools used for dynamic user interactions. 🔄</li>
-        </ul>
-
-        <h2>Features ✨</h2>
-        <ul>
-            <li><strong>Product Management:</strong> Add, update, delete products, and track inventory. 📦</li>
-            <li><strong>Customer Management:</strong> List and edit customer information. 👥</li>
-            <li><strong>Sales Transactions:</strong> Create sales transactions and reduce stock based on sales. 🛒</li>
-            <li><strong>Stock Update:</strong> Automatic stock update after a sale. 🔢</li>
-            <li><strong>Responsive Design:</strong> Works seamlessly across all devices. 📱💻</li>
-        </ul>
-    </body>
-    <p class="date">Date: 2024</p>
-</div>
-<div class="project-box">
-    <body>
-        <h1>Heart Rate Monitor Project 🚀❤️</h1>
-        <p>
-            This project aims to measure heart rate using an <strong>ESP32 microcontroller</strong> and a <strong>Pulse Sensor</strong>.
-            The project uses an ESP32 development board and the Blynk platform to collect and monitor heart rate data in real-time.
-        </p>
-
-        <h2>Tools Used in the Project:</h2>
-        <ul>
-            <li><strong>ESP32 Development Board</strong></li>
-            <li><strong>Pulse Sensor (Heart Rate Sensor)</strong></li>
-            <li><strong>Breadboard</strong></li>
-            <li><strong>Jumper Wires</strong></li>
-            <li><strong>USB Cable</strong></li>
-            <li><strong>Blynk App</strong></li>
-        </ul>
-
-        <h2>Project Goal:</h2>
-        <p>
-            The main goal of the project is to develop a system that measures an individual's heart rate and allows them
-            to monitor the data in real-time. This system can be used as a portable, low-cost health monitoring device.
-            It specifically aims to offer a practical solution for individuals who care about heart health, as well as athletes.
-            The system goes beyond traditional heart rate monitor devices by utilizing IoT (Internet of Things) technologies.
-            To achieve this, heart rate data is sent to the Blynk platform via Wi-Fi, allowing users to easily monitor their data on their smartphones.
-            As a result, users can access heart rate data anytime, anywhere, and analyze historical data.
-        </p>
-    </body>
-    <p class="date">Date: 2023</p>
-</div>
-<div class="project-box">
-    <body>
-        <h1>Recipe Site Project ❤️</h1>
-        <p>
-            This project is a simple recipe sharing website. After logging in, users can add recipes, leave comments, and rate them.
-        </p>
-
-        <h2>Tools Used in the Project:</h2>
-        <ul>
-            <li><strong>ASP.NET Core MVC</strong>: A powerful framework for developing modern web applications. 💻</li>
-            <li><strong>Entity Framework Core</strong>: ORM tool for database operations. 📂</li>
-            <li><strong>SQL Server</strong>: Reliable database management system for storing data. 🗃️</li>
-            <li><strong>JavaScript & jQuery</strong>: Used for dynamic user interactions and data processing. 🔄</li>
-            <li><strong>HTML5 & CSS3</strong>: Modern and responsive user interface design. 📱💻</li>
-        </ul>
-    </body>
-    <p class="date">Date: 2023</p>
-</div>
                 </div>
+</section>
+
+        <section id="languages">
+            <div class="content">
+                <h2><i class=""></i> Languages</h2>
+                <ul>
+                    <li><strong>English:</strong> Upper intermediate - B1</li>
+                    <li><strong>Turkish:</strong> Native language</li>
+                    <li><strong>Korean:</strong> Beginner - A1</li>
+                </ul>
             </div>
         </section>
-<section id="languages">
-    <div class="content">
-        <h2><i class=""></i> Languages</h2>
-        <ul>
-            <li><strong>English:</strong> Upper intermediate - B1</li>
-            <li><strong>Turkhis:</strong> Native language</li>
-            <li><strong>Korean :</strong> Beginner - A1</li>
-        </ul>
-    </div>
-</section>
-<section id="skills">
-    <div class="content">
-        <h2><i class=""></i> Skills</h2>
-        <p>Here are some of the technical and soft skills I have acquired throughout my career:</p>
-        <ul>
-            <li><strong>Programming Languages:</strong> : C#, Java, JavaScript</li>
-            <li><strong>Web Development:</strong> : .NET MVC, HTML, Frontend Web Development</li>
-            <li><strong>Database Management:</strong> SQL, MySQL</li>
-            <li><strong>Tools and Technologies:</strong> Git, Jira, REST API, Agile</li>
-            <li><strong>Soft Skills:</strong> Communication, Problem-Solving, Team Collaboration</li>
-        </ul>
-    </div>
-</section>
-<section id="hobbies">
-    <div class="content">
-        <h2><i class=""></i> Hobbies</h2>
-        <p>I enjoy a variety of hobbies that help me stay balanced and inspired, such as:</p>
-        <ul>
-            <li>Sketch</li>
-            <li>Exploring new technologies</li>
-            <li>Psychology</li>
-            <li>Mythology</li>
-            <li>Traveling & Exploring Foreign Cultures</li>
-            <li>Documentary & Biography</li>
-        </ul>
-    </div>
-</section>
-    </main>
+        <div class="experiment-container">
+            <section id="skills">
+                <div class="content">
+                    <h2><i class=""></i> Skills</h2>
+                    <p>Here are some of the technical and soft skills I have acquired throughout my career:</p>
+                    <ul>
+                        <li><strong>Programming Languages:</strong> C#, Java, JavaScript, Flutter/Dart</li>
+                        <li><strong>Web Development:</strong> .NET MVC, HTML, Frontend Web Development, Mobile Development</li>
+                        <li><strong>Database Management:</strong> SQL</li>
+                        <li><strong>Tools and Technologies:</strong> Git, Jira, REST API, Agile, Figma</li>
+                        <li><strong>Soft Skills:</strong> Communication, Problem-Solving, Team Collaboration</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section id="hobbies">
+                <div class="content">
+                    <h2><i class=""></i> Hobbies</h2>
+                    <p>I enjoy a variety of hobbies that help me stay balanced and inspired, such as:</p>
+                    <ul>
+                        <li>Sketch</li>
+                        <li>Exploring new technologies</li>
+                        <li>Psychology</li>
+                        <li>Mythology</li>
+                        <li>Traveling & Exploring Foreign Cultures</li>
+                        <li>Documentary & Biography</li>
+                    </ul>
+                </div>
+            </section>
+            </div class="experiment-container">
+</main>
+
+    <!-- JAVASCRIPT - Sayfanın en altında olmalı -->
+    <script>
+        // Sayfa yüklendiğinde çalışacak kodlar
+        document.addEventListener('DOMContentLoaded', function () {
+            const sidebar = document.getElementById('sidebar');
+            const overlay = document.getElementById('overlay');
+            const menuToggle = document.getElementById('menuToggle');
+            const menuClose = document.getElementById('menuClose');
+            const menuIcon = menuToggle.querySelector('i');
+
+            // Menü açma/kapama fonksiyonu
+            function toggleMenu() {
+                sidebar.classList.toggle('active');
+                overlay.classList.toggle('active');
+
+                // Menu icon değiştir (bars <-> times)
+                if (sidebar.classList.contains('active')) {
+                    menuIcon.classList.remove('fa-bars');
+                    menuIcon.classList.add('fa-times');
+                } else {
+                    menuIcon.classList.remove('fa-times');
+                    menuIcon.classList.add('fa-bars');
+                }
+            }
+
+            // Menüyü kapatma fonksiyonu
+            function closeMenu() {
+                sidebar.classList.remove('active');
+                overlay.classList.remove('active');
+                menuIcon.classList.remove('fa-times');
+                menuIcon.classList.add('fa-bars');
+            }
+
+            // Menü butonuna tıklama
+            if (menuToggle) {
+                menuToggle.addEventListener('click', function (event) {
+                    event.stopPropagation();
+                    toggleMenu();
+                });
+            }
+
+            // Menü içindeki çarpı butonuna tıklama
+            if (menuClose) {
+                menuClose.addEventListener('click', function () {
+                    closeMenu();
+                });
+            }
+
+            // Overlay'e tıklayınca menüyü kapat
+            if (overlay) {
+                overlay.addEventListener('click', function () {
+                    closeMenu();
+                });
+            }
+
+            // Menü linklerine tıklayınca kapat ve ilgili bölüme git
+            const menuLinks = document.querySelectorAll('#sidebar nav ul li a');
+            menuLinks.forEach(link => {
+                link.addEventListener('click', function (e) {
+                    // Mobil görünümde menüyü kapat
+                    if (window.innerWidth <= 768) {
+                        closeMenu();
+                    }
+
+                    // Aktif link'i işaretle
+                    menuLinks.forEach(l => l.classList.remove('active'));
+                    this.classList.add('active');
+
+                    // Smooth scroll ile ilgili bölüme git
+                    const targetId = this.getAttribute('href'); // #overview gibi
+                    if (targetId && targetId !== '#') {
+                        const targetElement = document.querySelector(targetId);
+                        if (targetElement) {
+                            e.preventDefault(); // Varsayılan davranışı engelle
+                            targetElement.scrollIntoView({
+                                behavior: 'smooth',
+                                block: 'start'
+                            });
+                        }
+                    }
+                    closeMenu();
+                });
+
+            });
+
+            // Sayfa boyutu değişince kontrol
+            window.addEventListener('resize', function () {
+                if (window.innerWidth > 768) {
+                    sidebar.classList.remove('active');
+                    overlay.classList.remove('active');
+                    menuIcon.classList.remove('fa-times');
+                    menuIcon.classList.add('fa-bars');
+                }
+            });
+
+            // Scroll pozisyonuna göre aktif menü linkini güncelle
+            window.addEventListener('scroll', function () {
+                const sections = document.querySelectorAll('section');
+                let current = '';
+
+                sections.forEach(section => {
+                    const sectionTop = section.offsetTop;
+                    const sectionHeight = section.clientHeight;
+                    if (pageYOffset >= sectionTop - 200) {
+                        current = section.getAttribute('id');
+                    }
+                });
+
+                menuLinks.forEach(link => {
+                    link.classList.remove('active');
+                    const href = link.getAttribute('href').substring(1); // #'i kaldır
+                    if (href === current) {
+                        link.classList.add('active');
+                    }
+                });
+            });
+
+            // Başlangıçta menü kapalı
+            closeMenu();
+        });
+        // Profil fotoğrafı büyütme
+        document.addEventListener('DOMContentLoaded', function () {
+            const profileImg = document.querySelector('.profile-picture img');
+
+            if (profileImg) {
+                profileImg.addEventListener('click', function (e) {
+                    e.stopPropagation();
+                    this.classList.toggle('enlarged');
+
+                    // Overlay ekle (opsiyonel)
+                    if (this.classList.contains('enlarged')) {
+                        const overlay = document.createElement('div');
+                        overlay.className = 'image-overlay';
+                        overlay.onclick = function () {
+                            profileImg.classList.remove('enlarged');
+                            this.remove();
+                        };
+                        document.body.appendChild(overlay);
+                    } else {
+                        const overlay = document.querySelector('.image-overlay');
+                        if (overlay) overlay.remove();
+                    }
+                });
+            }
+        });
+    </script>
 </body>
 </html>

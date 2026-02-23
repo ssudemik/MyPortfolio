@@ -1,6 +1,6 @@
 /* Genel stil */
 html {
-    scroll-behavior: smooth; /* Yumuşak kaydırma efekti */
+    scroll-behavior: smooth;
 }
 
 * {
@@ -11,28 +11,78 @@ html {
 }
 
 body {
-    background-color: #1e1e1e; /* VS Code Koyu Arka Plan */
-    color: #dcdcdc; /* Yazı Rengi */
+    background-color: #1e1e1e;
+    color: #dcdcdc;
     line-height: 1.6;
     display: flex;
     flex-direction: row;
     min-height: 100vh;
+    position: relative;
 }
 
-/* Header / Navbar */
+/* Header / Navbar - Açılır Kapanır Menü */
 header {
     width: 280px;
-    background-color: #1e1e1e; /* Dark background */
+    background-color: #1e1e1e;
     padding: 20px;
     text-align: left;
     position: fixed;
     height: 100%;
     top: 0;
+    left: -280px; /* Menü başlangıçta gizli */
     font-size: 16px;
-    box-shadow: 3px 0px 10px rgba(0, 0, 0, 0.5); /* Menüyü daha şık göstermek için */
-    transition: all 0.3s ease;
-    overflow-y: auto; /* İçeriğin taşmasını engelle */
+    box-shadow: 3px 0px 10px rgba(0, 0, 0, 0.5);
+    transition: left 0.3s ease;
+    overflow-y: auto;
+    z-index: 1000;
 }
+
+    header.active {
+        left: 0; /* Menü açıldığında */
+    }
+
+/* Menü açma/kapama butonu */
+.menu-toggle {
+    position: fixed;
+    top: 10px;
+    left: 10px;
+    z-index: 1001;
+    color: #61afef;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-size: 24px;
+    box-shadow: 0 2px 10px rgba(97, 175, 239, 0.3);
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+}
+
+    .menu-toggle:hover {
+        background-color: #4a8dc9;
+        transform: scale(1.1);
+        box-shadow: 0 4px 15px rgba(97, 175, 239, 0.5);
+    }
+
+/* Menü açıkken overlay */
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 999;
+    display: none;
+    backdrop-filter: blur(3px);
+}
+
+    .overlay.active {
+        display: block;
+    }
 
 header nav ul {
     list-style: none;
@@ -41,34 +91,35 @@ header nav ul {
     flex-direction: column;
 }
 
-header nav ul li {
-    margin: 15px 0;
-}
+    header nav ul li {
+        margin: 15px 0;
+    }
 
-header nav ul li a {
-    color: #dcdcdc; /* Link Rengi */
-    text-decoration: none;
-    font-size: 18px;
-    display: flex;
-    align-items: center;
-    gap: 15px;
-    padding: 12px 15px;
-    text-transform: uppercase;
-    border-radius: 5px;
-    transition: background-color 0.3s ease, color 0.3s ease;
-    border: 1px solid transparent; /* Hoverda border efekti */
-}
+        header nav ul li a {
+            color: #dcdcdc;
+            text-decoration: none;
+            font-size: 18px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            padding: 12px 15px;
+            text-transform: uppercase;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+            border: 1px solid transparent;
+        }
 
-header nav ul li a:hover {
-    background-color: #444; /* Hover Arka Plan */
-    color: #61afef; /* Hover Rengi (Mavi tonları) */
-    border-color: #61afef; /* Border hover efekti */
-}
+            header nav ul li a:hover {
+                background-color: #444;
+                color: #61afef;
+                border-color: #61afef;
+                transform: translateX(5px);
+            }
 
-/* Icon links in navbar */
-header nav ul li a i {
-    font-size: 24px;
-}
+            header nav ul li a i {
+                font-size: 24px;
+                width: 30px;
+            }
 
 /* Social icons container */
 .social-icons {
@@ -78,290 +129,486 @@ header nav ul li a i {
     margin-top: 30px;
 }
 
-.social-icons a {
-    background-color: #444;
-    padding: 12px;
-    border-radius: 10px;
-    display: inline-block;
-    color: #dcdcdc;
-    font-size: 24px;
-    transition: background-color 0.3s ease, color 0.3s ease;
-}
-
-.social-icons a:hover {
-    background-color: #61afef;
-    color: #fff;
-}
-
-/* Menu toggle for small screens */
-.menu-toggle {
-    display: none;
-}
-
-/* Ekran boyutuna göre navbarı responsive hale getirme */
-@media (max-width: 768px) {
-    header {
-        width: 100%;
-        position: relative;
-    }
-
-    .menu-toggle {
-        display: block;
-        font-size: 30px;
+    .social-icons a {
+        background-color: #444;
+        padding: 12px;
+        border-radius: 10px;
+        display: inline-block;
         color: #dcdcdc;
-        cursor: pointer;
+        font-size: 24px;
+        transition: all 0.3s ease;
     }
 
-    #nav-links {
-        display: none;
-        width: 100%;
-        flex-direction: column;
-    }
+        .social-icons a:hover {
+            background-color: #61afef;
+            color: #fff;
+            transform: translateY(-3px);
+        }
 
-    #nav-links.active {
-        display: flex;
-    }
-
-    header nav ul {
-        flex-direction: column;
-    }
-
-    header nav ul li {
-        text-align: center;
-    }
-
-    header nav ul li a {
-        font-size: 22px;
-        padding: 15px;
-    }
-}
-
-/* Main content */
+/* Main content - Menü butonu için padding */
 main {
-    margin-left: 280px;
-    padding: 30px;
-    width: calc(100% - 280px);
+    margin-left: 0;
+    padding: 30px 30px 30px 80px; /* Soldan buton için boşluk */
+    width: 100%;
     transition: margin-left 0.3s ease;
 }
 
-section {
-    margin-bottom: 50px;
-}
-
-h1, h2 {
-    font-size: 2em;
-    color: #61afef;
-}
-
-h3 {
-    font-size: 1.5em;
-    color: #f39c12;
-}
-
-p {
-    font-size: 1em;
-    color: #dcdcdc;
-}
-
+/* ===== MODERN KART TASARIMLARI ===== */
 .experiment-container, .project-container, .education-container {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 20px;
+    gap: 25px;
 }
 
-.experiment-box, .project-box, .education-box {
-    background-color: #444;
-    padding: 20px;
-    border-radius: 10px;
-    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.5);
-}
-
-.skills {
-    margin-top: 10px;
-}
-
-.skills span {
-    background-color: #555;
-    color: #fff;
-    padding: 5px 10px;
+.experiment-box, .project-box, .education-box, .experiment-box-first-child {
+    background: linear-gradient(145deg, #2d2d2d, #242424);
+    padding: 25px;
     border-radius: 20px;
-    margin-right: 10px;
+    box-shadow: 0 10px 30px -15px rgba(0, 0, 0, 0.5), inset 0 -2px 0 rgba(97, 175, 239, 0.3);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    position: relative;
+    overflow: hidden;
+}
+    .experiment-box-first-child {
+        margin-bottom: 25px;
+    }
+   
+
+    /* Kart hover efekti */
+    .experiment-box:hover, .project-box:hover, .education-box:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.7), inset 0 -2px 0 #61afef;
+        border-color: rgba(97, 175, 239, 0.3);
+    }
+
+    /* Kart başlıkları */
+    .experiment-box h3, .project-box h3, .education-box h3 {
+        font-size: 1.5em;
+        color: #61afef;
+        margin-bottom: 15px;
+        position: relative;
+        display: inline-block;
+    }
+
+        .experiment-box h3::after, .project-box h3::after, .education-box h3::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 40px;
+            height: 2px;
+            background: linear-gradient(90deg, #61afef, transparent);
+            border-radius: 2px;
+        }
+
+/* Skills etiketleri modern */
+.skills {
+    margin-top: 15px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
 }
 
-.skills span.python {
-    background-color: #f51010; /* Python rengi */
-}
-.skills span.r {
-    background-color: #55b7f4; /* TensorFlow rengi */
+    .skills span {
+        background: rgba(97, 175, 239, 0.1);
+        color: #61afef;
+        padding: 6px 12px;
+        border-radius: 30px;
+        font-size: 0.85em;
+        font-weight: 500;
+        letter-spacing: 0.5px;
+        transition: all 0.2s ease;
+        border: 1px solid rgba(97, 175, 239, 0.2);
+    }
+
+/* Skills bölümü modern - Languages gibi */
+#skills {
+    padding: 30px;
+    max-width: 500px;
+    background: linear-gradient(145deg, #2d2d2d, #242424);
+    border-radius: 20px;
+    box-shadow: 0 10px 30px -15px rgba(0, 0, 0, 0.5);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    transition: all 0.3s ease;
+    margin-bottom: 25px;
+    margin-top: 25px;
 }
 
-.skills span.js {
-    background-color: #f39c12; /* JavaScript rengi */
+    #skills:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.7);
+        border-color: rgba(97, 175, 239, 0.3);
+    }
+
+    #skills h2 {
+        font-size: 1.8rem;
+        margin-bottom: 20px;
+        color: #61afef;
+        display: flex;
+        align-items: center;
+        gap: 15px;
+    }
+
+        #skills h2 i {
+            font-size: 1.8rem;
+        }
+
+    #skills p {
+        font-size: 1rem;
+        margin-bottom: 20px;
+        line-height: 1.6;
+        color: #dcdcdc;
+    }
+
+    #skills ul {
+        list-style: none;
+        padding: 0;
+    }
+
+        #skills ul li {
+            font-size: 1rem;
+            margin: 10px 0;
+            text-align: left;
+            background: rgba(255, 255, 255, 0.03);
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+            color: #dcdcdc;
+            transition: all 0.3s ease;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+        }
+
+            #skills ul li:hover {
+                transform: translateX(10px);
+                background: rgba(97, 175, 239, 0.1);
+                border-color: rgba(97, 175, 239, 0.3);
+            }
+
+            #skills ul li strong {
+                color: #61afef;
+                margin-right: 8px;
+            }
+
+/* Hobbies bölümü modern - Languages gibi */
+#hobbies {
+    padding: 30px;
+    max-width: 500px;
+    background: linear-gradient(145deg, #2d2d2d, #242424);
+    border-radius: 20px;
+    box-shadow: 0 10px 30px -15px rgba(0, 0, 0, 0.5);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    transition: all 0.3s ease;
+    margin-bottom: 25px;
+    margin-top: 25px;
 }
 
-.skills span.swift {
-    background-color: #d04e09; /* D3.js rengi */
+    #hobbies:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.7);
+        border-color: rgba(97, 175, 239, 0.3);
+    }
+
+    #hobbies h2 {
+        font-size: 1.8rem;
+        margin-bottom: 20px;
+        color: #61afef;
+        display: flex;
+        align-items: center;
+        gap: 15px;
+    }
+
+        #hobbies h2 i {
+            font-size: 1.8rem;
+        }
+
+    #hobbies p {
+        font-size: 1rem;
+        margin-bottom: 20px;
+        line-height: 1.6;
+        color: #dcdcdc;
+    }
+
+    #hobbies ul {
+        list-style: none;
+        padding: 0;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr); /* İki sütunlu grid */
+        gap: 10px;
+    }
+
+        #hobbies ul li {
+            font-size: 1rem;
+            margin: 0;
+            text-align: left;
+            background: rgba(255, 255, 255, 0.03);
+            padding: 12px 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+            color: #dcdcdc;
+            transition: all 0.3s ease;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+            #hobbies ul li:hover {
+                transform: translateY(-3px);
+                background: rgba(97, 175, 239, 0.1);
+                border-color: rgba(97, 175, 239, 0.3);
+            }
+
+            /* Hobi ikonları için (opsiyonel) */
+            #hobbies ul li i {
+                color: #61afef;
+                font-size: 1.2rem;
+                width: 24px;
+            }
+
+/* Skills ve Hobbies için responsive düzen */
+@media (max-width: 768px) {
+    #skills, #hobbies {
+        padding: 20px;
+        max-width: 100%;
+        margin: 15px auto;
+    }
+
+        #skills h2, #hobbies h2 {
+            font-size: 1.6rem;
+        }
+
+        #skills ul li, #hobbies ul li {
+            font-size: 0.95rem;
+            padding: 12px;
+        }
+
+        #hobbies ul {
+            grid-template-columns: 1fr; /* Mobilde tek sütun */
+        }
 }
 
-.skills span.datascience {
-    background-color: #3a0bc7; /* TensorFlow rengi */
-}
-.skills span.elasticsearch {
-    background-color: #5397e9; /* TensorFlow rengi */
-}
-.skills span.dotnet {
-    background-color: #906bff; /* TensorFlow rengi */
-}
-.skills span.unrealengine {
-    background-color: #000000; /* TensorFlow rengi */
-}
-.skills span.tensorflow {
-    background-color: #e74c3c; /* TensorFlow rengi */
+@media (max-width: 480px) {
+    #skills, #hobbies {
+        padding: 15px;
+    }
+
+        #skills h2, #hobbies h2 {
+            font-size: 1.4rem;
+        }
 }
 
 .date {
-    margin-top: 10px;
+    margin-top: 15px;
     font-size: 0.9em;
     color: #888;
-}
-/* Skills ve Hobbies bölümleri için stil */
-#skills, #hobbies {
-    margin-bottom: 50px;
-}
-
-#skills ul, #hobbies ul {
-    list-style-type: disc;
-    padding-left: 20px;
-}
-
-#skills ul li, #hobbies ul li {
-    margin-bottom: 10px;
-    font-size: 18px;
-}
-
-#skills ul li strong, #hobbies ul li strong {
-    color: #61afef; /* Vurgulu başlıklar için */
-}
-/* Languages Bölümü */
-#languages {
-    padding: 30px;
-    max-width: 500px; /* Kutunun genişliği */
-    text-align: right; /* Metni sola hizala */
-    background-color: #2d2d2d; /* Koyu arka plan */
-    border-radius: 10px;
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-
-#languages:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.7);
-}
-
-/* Başlık */
-#languages h2 {
-    font-size: 1.8rem;
-    margin-bottom: 20px;
-    color: #61afef; /* Başlık rengi */
     display: flex;
     align-items: center;
-    gap: 15px;
+    gap: 5px;
 }
 
-/* İkon */
-#languages h2 i {
-    font-size: 1.8rem;
-    color: #61afef;
+    .date i {
+        color: #61afef;
+        font-size: 0.9em;
+    }
+
+/* Languages bölümü modern */
+#languages {
+    padding: 30px;
+    max-width: 500px;
+    background: linear-gradient(145deg, #2d2d2d, #242424);
+    border-radius: 20px;
+    box-shadow: 0 10px 30px -15px rgba(0, 0, 0, 0.5);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    transition: all 0.3s ease;
+    margin-bottom: 25px;
+    margin-top: 25px;
 }
 
-/* Açıklama Metni */
-#languages p {
-    font-size: 1rem;
-    margin-bottom: 20px;
-    line-height: 1.6;
-    color: #dcdcdc;
-}
-
-/* Liste */
-#languages ul {
-    list-style: none;
-    padding: 0;
-}
-
-#languages ul li {
-    font-size: 1rem;
-    margin: 10px 0;
-    text-align: left;
-    background: #3c3c3c; /* Liste arka planı */
-    padding: 15px;
-    border-radius: 8px;
-    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
-    color: #dcdcdc;
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-
-#languages ul li:hover {
-    transform: translateX(10px);
-    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.7);
-}
-
-/* Vurgulu Metin */
-#languages ul li strong {
-    color: #61afef; /* Vurgulu metin */
-}
-
-/* Responsive Tasarım */
-@media (max-width: 768px) {
-    #languages {
-        margin: 30px auto; /* Responsive modda kutuyu ortala */
-        max-width: calc(100% - 40px); /* Ekran genişliğine uyum sağla */
+    #languages:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.7);
+        border-color: rgba(97, 175, 239, 0.3);
     }
 
     #languages h2 {
-        font-size: 1.6rem;
+        font-size: 1.8rem;
+        margin-bottom: 20px;
+        color: #61afef;
+        display: flex;
+        align-items: center;
+        gap: 15px;
     }
 
-    #languages p {
-        font-size: 0.9rem;
-    }
+        #languages h2 i {
+            font-size: 1.8rem;
+        }
 
     #languages ul li {
-        font-size: 0.9rem;
+        background: rgba(255, 255, 255, 0.03);
+        border: 1px solid rgba(255, 255, 255, 0.05);
+        backdrop-filter: blur(10px);
+        transition: all 0.3s ease;
     }
-}
 
+        #languages ul li:hover {
+            transform: translateX(10px);
+            background: rgba(97, 175, 239, 0.1);
+            border-color: rgba(97, 175, 239, 0.3);
+        }
+
+/* Overview section modern */
 #overview {
     display: flex;
-    flex-direction: column; 
-    align-items: center; 
-    padding: 30px;
-}
-
-#overview .content {
-    text-align: center;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px;
+    background: linear-gradient(145deg, #2d2d2d, #242424);
+    border-radius: 30px;
+    box-shadow: 0 10px 30px -15px rgba(0, 0, 0, 0.5);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    margin-bottom: 40px;
 }
 
 .profile-picture {
-    margin-top: 20px; 
-    margin-bottom: 20px; 
+    margin-top: 20px;
+    margin-bottom: 20px;
+    position: relative;
+    display: flex;
+    justify-content: center; /* Yatay ortalama */
+    align-items: center; /* Dikey ortalama */
+    width: 100%; /* Tam genişlik */
 }
 
-.profile-picture img {
-    width: 150px; /* Görselin genişliği */
-    height: 150px; /* Görselin yüksekliği */
-    border-radius: 15px; /* Köşe yuvarlatma */
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Hafif gölge efekti */
-    object-fit: cover; /* Görseli çerçeveye sığdır */
+    .profile-picture::after {
+        content: '';
+        position: absolute;
+        top: 50%; /* Ortalamak için */
+        left: 50%; /* Ortalamak için */
+        transform: translate(-50%, -50%); /* Tam ortalama */
+        width: 160px; /* Fotoğraf boyutundan biraz büyük */
+        height: 160px;
+        border-radius: 20px;
+        background: linear-gradient(45deg, #61afef, transparent, #f39c12);
+        z-index: -1;
+        opacity: 0.5;
+        transition: all 0.3s ease;
+    }
+
+    .profile-picture img {
+        width: 150px;
+        height: 150px;
+        border-radius: 20px;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+        object-fit: cover;
+        border: 3px solid rgba(97, 175, 239, 0.3);
+        transition: all 0.3s ease;
+        cursor: pointer; /* Tıklanabilir olduğunu göster */
+        position: relative;
+        z-index: 1;
+    }
+
+        /* Tıklanınca büyüme efekti */
+        .profile-picture img:active {
+            transform: scale(1.2);
+        }
+
+        /* İsterseniz hover'da da büyüyebilir */
+        .profile-picture img:hover {
+            transform: scale(1.1);
+            border-color: #61afef;
+        }
+
+        /* Büyük görüntüleme modu için (isteğe bağlı) */
+        .profile-picture img.enlarged {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%) scale(1.5);
+            width: 300px;
+            height: 300px;
+            z-index: 9999;
+            border: 3px solid #61afef;
+            box-shadow: 0 0 30px rgba(0, 0, 0, 0.5);
+        }
+.image-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.8);
+    z-index: 9998;
+    cursor: pointer;
 }
 
 /* Responsive Tasarım */
 @media (max-width: 768px) {
-    #overview .content {
-        padding: 10px; /* Mobilde daha az padding */
+    body {
+        flex-direction: column;
+    }
+
+    header {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    .menu-toggle {
+        top: 15px;
+        left: 15px;
+        width: 45px;
+        height: 45px;
+        font-size: 20px;
+    }
+
+    main {
+        padding: 20px 20px 20px 70px;
+    }
+
+    .experiment-container,
+    .project-container,
+    .education-container {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    h1, h2 {
+        font-size: 1.8em;
+    }
+
+    #overview {
+        padding: 25px;
+    }
+}
+
+@media (max-width: 480px) {
+    .menu-toggle {
+        top: 10px;
+        left: 10px;
+        width: 40px;
+        height: 40px;
+        font-size: 18px;
+    }
+
+    main {
+        padding: 15px 15px 15px 60px;
+    }
+
+    .experiment-box,
+    .project-box,
+    .education-box {
+        padding: 20px;
+    }
+
+    h1, h2 {
+        font-size: 1.5em;
     }
 
     .profile-picture img {
-        width: 120px; /* Görsel boyutunu mobilde küçült */
+        width: 120px;
         height: 120px;
     }
+    
 }
