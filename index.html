@@ -1,717 +1,108 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <title>Sude Emik's Portfolio</title>
-    <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-</head>
-<body>
-    <div class="menu-toggle" id="menuToggle">
-        <i class="fas fa-bars"></i>
-    </div>
-
-    <!-- Overlay (menü açıkken arka planı karartmak için) -->
-    <div class="overlay" id="overlay"></div>
-    <header id="sidebar">
-        <nav>
-            <ul id="nav-links">
-                <li><a href="#overview">Overview</a></li>
-                <li><a href="#education">Education</a></li>
-                <li><a href="#experiments">Experiences</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#languages">Languages</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#hobbies">Hobbies</a></li>
-            </ul>
-            <div class="social-icons">
-                <a href="https://github.com/ssudemik" target="_blank"><i class="fab fa-github"></i></a>
-                <a href="https://www.linkedin.com/in/sude-emik-927935208/" target="_blank"><i class="fab fa-linkedin"></i></a>
-                <a href="mailto:sudeemik23@gmail.com"><i class="fas fa-envelope"></i></a>
-                <a href="tel:+905340727054"><i class="fas fa-phone-alt"></i></a>
-            </div>
-        </nav>
-    </header>
-
-    <main>
-        <section id="overview">
-            <div class="content">
-                <h1>Welcome to My Portfolio</h1>
-                <div class="profile-picture">
-                    <img src="sude.photo.jpeg" alt="Sude Emik's Photo">
-                </div>
-                <p>
-                    Hi, I am Sude Emik and I am 22 years old, a Computer Engineer.
-                    I graduated with honors from Fenerbahçe University and continued my education in Aviation Management at Anadolu University.
-                    I have a strong passion for software development and enjoy exploring new technologies and creating innovative projects.
-                    To make an impact on a global scale, I place great emphasis on learning new languages.
-                    With strong communication skills and a quick learning ability, I effectively complete tasks and easily adapt to teamwork.
-                    Additionally, I have an interest in human psychology and enjoy observing and learning about this field.
-                </p>
-            </div>
-        </section>
-
-        <section id="education">
-            <div class="content">
-                <h2><i class=""></i> Education</h2>
-                <p>Here are the details of my educational background, including the schools and extracurricular activities that have shaped my career.</p>
-                <div class="education-container">
-                    <div class="education-box">
-                        <h3>Fenerbahçe University</h3>
-                        <p class="date">2020 - 2024</p>
-                        <p>Graduated, Computer Engineer Department</p>
-                        <h4>Key Courses and Activities</h4>
-                        <ul>
-                            <li>Logical System</li>
-                            <li>Data Science, Big Data</li>
-                            <li>Image Processing</li>
-                            <li>Web, Mobile Application Development</li>
-                            <li>Advanced Excel Practice</li>
-                        </ul>
-                        <h4>Clubs & Activities</h4>
-                        <ul>
-                            <li>Google Developer Student Club Core Team Member</li>
-                        </ul>
-                    </div>
-                    <div>
-                        <div class="education-box">
-                            <h3>Anadolu University</h3>
-                            <p class="date">2024 - Present</p>
-                            <p>First-Year Student, Aviation Management Department</p>
-                        </div>
-                        <br />
-                        <br />
-                        <br />
-                        <div class="education-box">
-                            <h3>Şişli Anadolu High School</h3>
-                            <p class="date">2015 - 2019</p>
-                            <p>High School Diploma</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="experiments">
-            <div class="content">
-                <h2><i class=""></i> Experiences</h2>
-                <p>
-                    Here are some projects and experiences that allowed me to explore and learn
-                    new skills in technology and software development during my academic journey.
-                </p>
-                <div class="experiment-box-first-child">
-                    <h3>
-                        Model Bilgi İşlem - Software Developer
-                    </h3>
-                    <p>
-                        I am currently working as a Software Developer, focusing primarily on Flutter-based mobile and web applications.
-                        I develop cross-platform applications using Flutter and collaborate closely with backend teams to ensure seamless API integrations.
-                        I translate Figma design files into responsive and scalable user interfaces while maintaining design consistency.
-                        I actively work on REST API integrations, secure authentication systems (OTP, token-based authentication),
-                        and secure storage management. I collaborate with .NET backend services and use Swagger for API testing and validation.
-                        Additionally, I contribute to ERP-related modules, optimize application performance,
-                        and participate in Agile development processes within a collaborative team environment.
-                    </p>
-                    <div class="skills">
-                        <span class="flutter">Flutter</span>
-                        <span class="dart">Dart</span>
-                        <span class="dotnet">.NET</span>
-                        <span class="api">REST API</span>
-                        <span class="figma">Figma</span>
-                        <span class="git">Git</span>
-                        <span class="security">Token & Secure Storage</span>
-                    </div>
-                    <p class="date">Date: March 2025 - Present</p>
-                </div>
-
-                <div class="experiment-container">
-                    <div class="experiment-box">
-                        <h3>
-                            SoftTech - Software Developer
-                        </h3>
-                        <p>
-                            I worked on screen design and backend development for users on the Plateau platform.
-                            I contributed to the agile working system by using the Jira platform.
-                            I observed project management and team communication processes.
-                            I advanced my skills in backend development through C# training.
-                        </p>
-                        <div class="skills">
-                            <span class="unrealengine">C#</span>
-                            <span class="r">JavaScript</span>
-                            <span class="python">Jira, Agile</span>
-                            <span class="dotnet">.NET</span>
-                            <span class="swift">SQL</span>
-                        </div>
-                        <p class="date">Date: April - September 2024</p>
-                    </div>
-                    <div class="experiment-box">
-                        <h3>
-                            Infinidium Tech - Software Internship
-                        </h3>
-                        <p>
-                            I participated in a project where I developed my skills in algorithm development, programming, and
-                            database management. As a result of my tasks, I set up a server and created a commercial
-                            automation site that operates effectively using MVC technology.
-                            I had the opportunity to work on a project involving artificial intelligence and deep learning.
-                            I enhanced my communication skills by using the English language effectively
-                        </p>
-                        <div class="skills">
-                            <span class="unrealengine">C#</span>
-                            <span class="dotnet">.NET</span>
-                            <span class="datascience">MVC</span>
-                            <span class="swift">SQL</span>
-                        </div>
-                        <p class="date">Date: July - October 2023</p>
-                    </div>
-
-                    <div class="experiment-box">
-                        <h3>SoftTech - Software Developer Internship</h3>
-                        <p>
-                            I received training in the Java programming language while working with the Personal Finance
-                            Manager team.
-                            I worked on a REST API server-client application developed for banking purposes.
-                            I established a connection for database read and write operations to ensure the application's
-                            functionality. I successfully set up and completed the project of bringing the server environment
-                            online.
-                        </p>
-                        <div class="skills">
-                            <span class="unrealengine">REST API</span>
-                            <span class="r">Java</span>
-                            <span class="swift">SQL</span>
-                            <span class="python">Jira, Agile</span>
-                        </div>
-                        <p class="date">Date: June - August 2022</p>
-                    </div>
-                    <div class="experiment-box">
-                        <h3>
-                            Fenerbahçe Universitesi - Google Developer Student Club Core Team
-                        </h3>
-                        <p>
-                            I was part of the leadership team in the Google Developer Student Club Core Team.
-                            I organized events across the school. I was responsible for design and poster preparation for the
-                            events.
-                        </p>
-                        <div class="skills">
-                            <span class="r">Teamwork</span>
-                            <span class="r">Responsibility</span>
-                        </div>
-                        <p class="date">Date: 2021-2023</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="projects">
-            <div class="content">
-                <h2><i class=""></i> Projects</h2>
-                <p>
-                    These are the major projects I've worked on, showcasing my technical skills and passion for innovation.
-                    Each project has been a step towards building solutions for real-world problems.
-                </p>
-                <!-- MOBILE PHOTO GALLERY PROJECT -->
-
-                <div class="project-container">
-                    <div class="project-box">
-                        <h1>Mobile Photo Gallery App 📱🖼️</h1>
-                        <p>
-                            This project is a <strong>mobile photo gallery application</strong> developed using Flutter.
-                            The main purpose of the application is to allow users to capture photos, upload images from the gallery,
-                            display them in a dynamic list/grid structure, and delete images when needed.
-                        </p>
-
-                        <h2>Technologies Used:</h2>
-                        <ul>
-                            <li><strong>Flutter</strong>: Cross-platform mobile development framework.</li>
-                            <li><strong>Dart</strong>: Programming language used in Flutter development.</li>
-                            <li><strong>Image Picker Package</strong>: Used to capture photos via camera and select images from gallery.</li>
-                            <li><strong>State Management (setState)</strong>: For real-time UI updates.</li>
-                            <li><strong>GridView & ListView</strong>: To display images dynamically.</li>
-                        </ul>
-
-                        <h2>Core Features:</h2>
-                        <ul>
-                            <li><strong>Camera Integration:</strong> Users can take photos directly from the app. 📸</li>
-                            <li><strong>Gallery Upload:</strong> Users can select existing photos from their device gallery. 🖼️</li>
-                            <li><strong>Dynamic Image Display:</strong> Images are displayed instantly without restarting the app. 🔄</li>
-                            <li><strong>Delete Functionality:</strong> Users can remove images from the list dynamically. 🗑️</li>
-                            <li><strong>Responsive UI:</strong> Works smoothly across different screen sizes.</li>
-                        </ul>
-
-                        <h2>Project Purpose:</h2>
-                        <p>
-                            The goal of this project was to understand device permissions, camera integration,
-                            local file handling, and dynamic state management in Flutter. It focuses on creating
-                            a user-friendly mobile experience with real-time UI updates.
-                        </p>
-
-                        <p class="date">Date: 2025</p>
-                    </div>
-
-
-                    <!-- FLUTTER WEB GRID PROJECT -->
-                    <div class="project-box">
-                        <h1>Flutter Web Grid Layout Project 🌐🧩</h1>
-                        <p>
-                            This project was developed using <strong>Flutter Web</strong> and focuses on building
-                            responsive grid-based layouts for modern web applications.
-                            The application demonstrates how Flutter can be used not only for mobile apps
-                            but also for powerful and responsive web interfaces.
-                        </p>
-
-                        <h2>Technologies Used:</h2>
-                        <ul>
-                            <li><strong>Flutter Web</strong>: Used to build responsive web UI.</li>
-                            <li><strong>Dart</strong>: Core programming language.</li>
-                            <li><strong>GridView & SliverGrid</strong>: For advanced grid layouts.</li>
-                            <li><strong>MediaQuery</strong>: For responsive design handling.</li>
-                            <li><strong>Custom Widgets</strong>: Reusable UI components.</li>
-                        </ul>
-
-                        <h2>Core Features:</h2>
-                        <ul>
-                            <li><strong>Responsive Grid System:</strong> Automatically adjusts column count based on screen size. 📱💻</li>
-                            <li><strong>Dynamic Card Layout:</strong> Items displayed in modern card designs.</li>
-                            <li><strong>Adaptive UI:</strong> Different layouts for desktop and mobile views.</li>
-                            <li><strong>Performance Optimization:</strong> Efficient rendering with GridView builder.</li>
-                            <li><strong>Clean Architecture:</strong> Component-based structure.</li>
-                        </ul>
-
-                        <h2>Project Purpose:</h2>
-                        <p>
-                            The aim of this project was to explore Flutter’s web capabilities,
-                            understand responsive grid systems, and implement adaptive layouts.
-                            It demonstrates how Flutter can compete with traditional web technologies
-                            like HTML, CSS, and JavaScript in UI development.
-                        </p>
-
-                        <p class="date">Date: 2025</p>
-                    </div>
-
-
-                    <div class="project-box">
-                        <h1>Commercial Automation Management System 🚀📊</h1>
-                        <p>
-                            This project is an <strong>automation management system</strong> designed to make daily business processes
-                            more efficient for companies. Users can monitor operations through the admin panel while all data is managed
-                            securely and quickly thanks to database integration.
-                        </p>
-                        <h2>Technologies Used:</h2>
-                        <ul>
-                            <li><strong>ASP.NET Core MVC</strong>: A powerful framework for developing modern web applications. 💻</li>
-                            <li><strong>Entity Framework Core</strong>: ORM tool for database operations. 📂</li>
-                            <li><strong>SQL Server</strong>: Reliable database management system for storing data. 🗃️</li>
-                            <li><strong>JavaScript & jQuery</strong>: Used for dynamic user interactions and data processing. 🔄</li>
-                            <li><strong>HTML5 & CSS3</strong>: Modern and responsive user interface design. 📱💻</li>
-                            <li><strong>Bootstrap</strong>: A CSS framework for quick and easy design. 🎨</li>
-                            <li><strong>AJAX</strong>: Enables fast data exchange without page reloads. 🔄</li>
-                        </ul>
-                        <h2>Features:</h2>
-                        <ul>
-                            <li><strong>User Management:</strong> Login, logout, password reset, and profile update. 🔑👤</li>
-                            <li><strong>Data Management:</strong> Viewing and updating user data. 📈</li>
-                            <li><strong>Reporting:</strong> Reports and analyses of business processes. 📊</li>
-                            <li><strong>Notification System:</strong> Sending real-time notifications to users. 📨</li>
-                            <li><strong>Role-Based Authorization:</strong> Access management for different user roles. 🛡️</li>
-                            <li><strong>Database Integration:</strong> Secure data management with SQL Server. 🔐</li>
-                        </ul>
-                        <h2>Live Project:</h2>
-                        <p>
-                            You can visit the live version of my project <a href="https://sudila.com.tr/Login/Index/?ReturnUrl=%2fCategory%2fIndex" target="_blank" style="color: #00BFFF;">here</a>.
-                        </p>
-                        <h2>Test Login Details:</h2>
-                        <h3>Customer Login:</h3>
-                        <ul>
-                            <li><strong>Email:</strong> nurhankalkan@gmail.com</li>
-                            <li><strong>Password:</strong> 1</li>
-                        </ul>
-                        <h3>Admin Login:</h3>
-                        <ul>
-                            <li><strong>Email:</strong> sudeemik@gmail.com</li>
-                            <li><strong>Password:</strong> 12</li>
-                        </ul>
-                        <p class="date">Date: 2024</p>
-                    </div>
-
-                    <div class="project-box">
-                        <h1>RazorPageDeneme Project 🚀📦</h1>
-                        <p>
-                            This project is a <strong>basic management system</strong> developed to help businesses effectively manage
-                            their product, customer, and sales processes. Users can track product inventory, manage customer information,
-                            and record sales transactions.
-                        </p>
-                        <h2>Technologies Used 🌐</h2>
-                        <ul>
-                            <li><strong>ASP.NET Core Razor Pages</strong>: A user-friendly and modern web application development framework. 💻</li>
-                            <li><strong>Entity Framework Core</strong>: ORM tool for database operations. 📂</li>
-                            <li><strong>SQL Server</strong>: A powerful database management system for securely storing data. 🗃️</li>
-                            <li><strong>Bootstrap</strong>: A CSS framework for stylish and responsive user interfaces. 🎨</li>
-                            <li><strong>JavaScript & jQuery</strong>: Tools used for dynamic user interactions. 🔄</li>
-                        </ul>
-                        <h2>Features ✨</h2>
-                        <ul>
-                            <li><strong>Product Management:</strong> Add, update, delete products, and track inventory. 📦</li>
-                            <li><strong>Customer Management:</strong> List and edit customer information. 👥</li>
-                            <li><strong>Sales Transactions:</strong> Create sales transactions and reduce stock based on sales. 🛒</li>
-                            <li><strong>Stock Update:</strong> Automatic stock update after a sale. 🔢</li>
-                            <li><strong>Responsive Design:</strong> Works seamlessly across all devices. 📱💻</li>
-                        </ul>
-                        <p class="date">Date: 2024</p>
-                    </div>
-
-                    <div class="project-box">
-                        <h1>Heart Rate Monitor Project 🚀❤️</h1>
-                        <p>
-                            This project aims to measure heart rate using an <strong>ESP32 microcontroller</strong> and a <strong>Pulse Sensor</strong>.
-                            The project uses an ESP32 development board and the Blynk platform to collect and monitor heart rate data in real-time.
-                        </p>
-                        <h2>Tools Used in the Project:</h2>
-                        <ul>
-                            <li><strong>ESP32 Development Board</strong></li>
-                            <li><strong>Pulse Sensor (Heart Rate Sensor)</strong></li>
-                            <li><strong>Breadboard</strong></li>
-                            <li><strong>Jumper Wires</strong></li>
-                            <li><strong>USB Cable</strong></li>
-                            <li><strong>Blynk App</strong></li>
-                        </ul>
-                        <h2>Project Goal:</h2>
-                        <p>
-                            The main goal of the project is to develop a system that measures an individual's heart rate and allows them
-                            to monitor the data in real-time. This system can be used as a portable, low-cost health monitoring device.
-                            It specifically aims to offer a practical solution for individuals who care about heart health, as well as athletes.
-                            The system goes beyond traditional heart rate monitor devices by utilizing IoT (Internet of Things) technologies.
-                            To achieve this, heart rate data is sent to the Blynk platform via Wi-Fi, allowing users to easily monitor their data on their smartphones.
-                            As a result, users can access heart rate data anytime, anywhere, and analyze historical data.
-                        </p>
-                        <p class="date">Date: 2023</p>
-                    </div>
-
-                    <div class="project-box">
-                        <h1>Recipe Site Project ❤️</h1>
-                        <p>
-                            This project is a simple recipe sharing website. After logging in, users can add recipes, leave comments, and rate them.
-                        </p>
-                        <h2>Tools Used in the Project:</h2>
-                        <ul>
-                            <li><strong>ASP.NET Core MVC</strong>: A powerful framework for developing modern web applications. 💻</li>
-                            <li><strong>Entity Framework Core</strong>: ORM tool for database operations. 📂</li>
-                            <li><strong>SQL Server</strong>: Reliable database management system for storing data. 🗃️</li>
-                            <li><strong>JavaScript & jQuery</strong>: Used for dynamic user interactions and data processing. 🔄</li>
-                            <li><strong>HTML5 & CSS3</strong>: Modern and responsive user interface design. 📱💻</li>
-                        </ul>
-                        <p class="date">Date: 2023</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="languages">
-            <div class="content">
-                <h2><i class=""></i> Languages</h2>
-                <ul>
-                    <li><strong>English:</strong> Upper intermediate - B1</li>
-                    <li><strong>Turkish:</strong> Native language</li>
-                    <li><strong>Korean:</strong> Beginner - A1</li>
-                </ul>
-            </div>
-        </section>
-        <div class="experiment-container">
-            <section id="skills">
-                <div class="content">
-                    <h2><i class=""></i> Skills</h2>
-                    <p>Here are some of the technical and soft skills I have acquired throughout my career:</p>
-                    <ul>
-                        <li><strong>Programming Languages:</strong> C#, Java, JavaScript, Flutter/Dart</li>
-                        <li><strong>Web Development:</strong> .NET MVC, HTML, Frontend Web Development, Mobile Development</li>
-                        <li><strong>Database Management:</strong> SQL</li>
-                        <li><strong>Tools and Technologies:</strong> Git, Jira, REST API, Agile, Figma</li>
-                        <li><strong>Soft Skills:</strong> Communication, Problem-Solving, Team Collaboration</li>
-                    </ul>
-                </div>
-            </section>
-
-            <section id="hobbies">
-                <div class="content">
-                    <h2><i class=""></i> Hobbies</h2>
-                    <p>I enjoy a variety of hobbies that help me stay balanced and inspired, such as:</p>
-                    <ul>
-                        <li>Sketch</li>
-                        <li>Exploring new technologies</li>
-                        <li>Psychology</li>
-                        <li>Mythology</li>
-                        <li>Traveling & Exploring Foreign Cultures</li>
-                        <li>Documentary & Biography</li>
-                    </ul>
-                </div>
-            </section>
-        </div>
-    </main>
-
-    <!-- JAVASCRIPT - Sayfanın en altında olmalı -->
-    <!--<script>
-        // Sayfa yüklendiğinde çalışacak kodlar
-        document.addEventListener('DOMContentLoaded', function () {
-            const sidebar = document.getElementById('sidebar');
-            const overlay = document.getElementById('overlay');
-            const menuToggle = document.getElementById('menuToggle');
-            const menuClose = document.getElementById('menuClose');
-            const menuIcon = menuToggle.querySelector('i');
-
-            // Menü açma/kapama fonksiyonu
-            function toggleMenu() {
-                sidebar.classList.toggle('active');
-                overlay.classList.toggle('active');
-
-                // Menu icon değiştir (bars <-> times)
-                if (sidebar.classList.contains('active')) {
-                    menuIcon.classList.remove('fa-bars');
-                    menuIcon.classList.add('fa-times');
-                } else {
-                    menuIcon.classList.remove('fa-times');
-                    menuIcon.classList.add('fa-bars');
-                }
-            }
-
-            // Menüyü kapatma fonksiyonu
-            function closeMenu() {
-                sidebar.classList.remove('active');
-                overlay.classList.remove('active');
-                menuIcon.classList.remove('fa-times');
-                menuIcon.classList.add('fa-bars');
-            }
-
-            // Menü butonuna tıklama
-            if (menuToggle) {
-                menuToggle.addEventListener('click', function (event) {
-                    event.stopPropagation();
-                    toggleMenu();
-                });
-            }
-
-            // Menü içindeki çarpı butonuna tıklama
-            if (menuClose) {
-                menuClose.addEventListener('click', function () {
-                    closeMenu();
-                });
-            }
-
-            // Overlay'e tıklayınca menüyü kapat
-            if (overlay) {
-                overlay.addEventListener('click', function () {
-                    closeMenu();
-                });
-            }
-
-            // Menü linklerine tıklayınca kapat ve ilgili bölüme git
-            const menuLinks = document.querySelectorAll('#sidebar nav ul li a');
-            menuLinks.forEach(link => {
-                link.addEventListener('click', function (e) {
-                    // Mobil görünümde menüyü kapat
-                    if (window.innerWidth <= 768) {
-                        closeMenu();
-                    }
-
-                    // Aktif link'i işaretle
-                    menuLinks.forEach(l => l.classList.remove('active'));
-                    this.classList.add('active');
-
-                    // Smooth scroll ile ilgili bölüme git
-                    const targetId = this.getAttribute('href'); // #overview gibi
-                    if (targetId && targetId !== '#') {
-                        const targetElement = document.querySelector(targetId);
-                        if (targetElement) {
-                            e.preventDefault(); // Varsayılan davranışı engelle
-                            targetElement.scrollIntoView({
-                                behavior: 'smooth',
-                                block: 'start'
-                            });
-                        }
-                    }
-                    closeMenu();
-                });
-
-            });
-
-            // Sayfa boyutu değişince kontrol
-            window.addEventListener('resize', function () {
-                if (window.innerWidth > 768) {
-                    sidebar.classList.remove('active');
-                    overlay.classList.remove('active');
-                    menuIcon.classList.remove('fa-times');
-                    menuIcon.classList.add('fa-bars');
-                }
-            });
-
-            // Scroll pozisyonuna göre aktif menü linkini güncelle
-            window.addEventListener('scroll', function () {
-                const sections = document.querySelectorAll('section');
-                let current = '';
-
-                sections.forEach(section => {
-                    const sectionTop = section.offsetTop;
-                    const sectionHeight = section.clientHeight;
-                    if (pageYOffset >= sectionTop - 200) {
-                        current = section.getAttribute('id');
-                    }
-                });
-
-                menuLinks.forEach(link => {
-                    link.classList.remove('active');
-                    const href = link.getAttribute('href').substring(1); // #'i kaldır
-                    if (href === current) {
-                        link.classList.add('active');
-                    }
-                });
-            });
-
-            // Başlangıçta menü kapalı
-            closeMenu();
-        });
-        // Profil fotoğrafı büyütme
-        document.addEventListener('DOMContentLoaded', function () {
-            const profileImg = document.querySelector('.profile-picture img');
-
-            if (profileImg) {
-                profileImg.addEventListener('click', function (e) {
-                    e.stopPropagation();
-                    this.classList.toggle('enlarged');
-
-                    // Overlay ekle (opsiyonel)
-                    if (this.classList.contains('enlarged')) {
-                        const overlay = document.createElement('div');
-                        overlay.className = 'image-overlay';
-                        overlay.onclick = function () {
-                            profileImg.classList.remove('enlarged');
-                            this.remove();
-                        };
-                        document.body.appendChild(overlay);
-                    } else {
-                        const overlay = document.querySelector('.image-overlay');
-                        if (overlay) overlay.remove();
-                    }
-                });
-            }
-        });
-    </script>-->
-
-    <script>
-        // Sayfa yüklendiğinde çalışacak kodlar
-        document.addEventListener('DOMContentLoaded', function () {
-            const sidebar = document.getElementById('sidebar');
-            const overlay = document.getElementById('overlay');
-            const menuToggle = document.getElementById('menuToggle');
-            const menuClose = document.getElementById('menuClose');
-            const menuIcon = menuToggle.querySelector('i');
-
-            // Menü açma/kapama fonksiyonu
-            function toggleMenu() {
-                sidebar.classList.toggle('active');
-                overlay.classList.toggle('active');
-
-                if (sidebar.classList.contains('active')) {
-                    menuIcon.classList.remove('fa-bars');
-                    menuIcon.classList.add('fa-times');
-                } else {
-                    menuIcon.classList.remove('fa-times');
-                    menuIcon.classList.add('fa-bars');
-                }
-            }
-
-            function closeMenu() {
-                sidebar.classList.remove('active');
-                overlay.classList.remove('active');
-                menuIcon.classList.remove('fa-times');
-                menuIcon.classList.add('fa-bars');
-            }
-
-            if (menuToggle) {
-                menuToggle.addEventListener('click', function (event) {
-                    event.stopPropagation();
-                    toggleMenu();
-                });
-            }
-
-            if (menuClose) {
-                menuClose.addEventListener('click', closeMenu);
-            }
-
-            if (overlay) {
-                overlay.addEventListener('click', closeMenu);
-            }
-
-            // Menü linkleri
-            const menuLinks = document.querySelectorAll('#sidebar nav ul li a');
-            menuLinks.forEach(link => {
-                link.addEventListener('click', function (e) {
-                    if (window.innerWidth <= 767) {
-                        closeMenu();
-                    }
-
-                    menuLinks.forEach(l => l.classList.remove('active'));
-                    this.classList.add('active');
-
-                    const targetId = this.getAttribute('href');
-                    if (targetId && targetId !== '#') {
-                        const targetElement = document.querySelector(targetId);
-                        if (targetElement) {
-                            e.preventDefault();
-                            targetElement.scrollIntoView({
-                                behavior: 'smooth',
-                                block: 'start'
-                            });
-                        }
-                    }
-                });
-            });
-
-            // Scroll ile aktif link
-            window.addEventListener('scroll', function () {
-                const sections = document.querySelectorAll('section');
-                let current = '';
-
-                sections.forEach(section => {
-                    const sectionTop = section.offsetTop;
-                    if (pageYOffset >= sectionTop - 200) {
-                        current = section.getAttribute('id');
-                    }
-                });
-
-                menuLinks.forEach(link => {
-                    link.classList.remove('active');
-                    const href = link.getAttribute('href').substring(1);
-                    if (href === current) {
-                        link.classList.add('active');
-                    }
-                });
-                closeMenu();
-            });
-
-            // Profil fotoğrafı büyütme
-            const profileImg = document.querySelector('.profile-picture img');
-            if (profileImg) {
-                profileImg.addEventListener('click', function (e) {
-                    e.stopPropagation();
-                    this.classList.toggle('enlarged');
-
-                    if (this.classList.contains('enlarged')) {
-                        const overlay = document.createElement('div');
-                        overlay.className = 'image-overlay';
-                        overlay.onclick = function () {
-                            profileImg.classList.remove('enlarged');
-                            this.remove();
-                        };
-                        document.body.appendChild(overlay);
-                    } else {
-                        const overlay = document.querySelector('.image-overlay');
-                        if (overlay) overlay.remove();
-                    }
-                });
-            }
-
-            // Başlangıçta menü kapalı
-            closeMenu();
-        });
-    </script>
-</body>
-</html>
+<html lang="tr" data-lang="tr"><head><meta charset="utf-8"><title>Sude Emik</title>
+<meta name="claude:search" content="Bilingual Turkish and English portfolio site of software developer Sude Emik. Shows a 28-country HR application case study, work experience, selected projects, skills and contact details in a soft baby blue and turquoise design with arched shapes.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Sude Emik, C# / .NET yazılım geliştirici. Software developer in Istanbul building enterprise applications.">
+<meta property="og:type" content="website"><meta property="og:title" content="Sude Emik, Software Developer"><meta property="og:description" content="Yazılımı da, arkasındaki işi de anlıyorum. I understand the software and the business behind it."><meta property="og:url" content="https://ssudemik.github.io/MyPortfolio/"><meta property="og:image" content="https://ssudemik.github.io/MyPortfolio/onizleme.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#c8e8f2">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M5 30V16a11 11 0 0 1 22 0v14z' fill='%230b7480'/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:Marcellus;src:url(fonts/marcellus-latin-400-normal.woff2);font-display:swap;unicode-range:U+0-FF,U+131,U+2000-206F}
+@font-face{font-family:Marcellus;src:url(fonts/marcellus-latin-ext-400-normal.woff2);font-display:swap;unicode-range:U+100-130,U+132-2AF}
+@font-face{font-family:Mulish;font-weight:200 900;src:url(fonts/mulish-latin-wght-normal.woff2);font-display:swap;unicode-range:U+0-FF,U+131,U+2000-206F}
+@font-face{font-family:Mulish;font-weight:200 900;src:url(fonts/mulish-latin-ext-wght-normal.woff2);font-display:swap;unicode-range:U+100-130,U+132-2AF}
+:root{color-scheme:light;--sky:#c8e8f2;--aqua:#d9f3ef;--white:#fbfeff;--ink:#0f3d4a;--soft:#3f6470;--teal:#0b7480}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--white);color:var(--ink);font:400 17px/1.65 Mulish,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.12;margin:0;text-wrap:balance}h2{font-size:clamp(32px,4.4vw,46px)}h3{font-size:24px}p,ul,ol,dl,dd{margin:0;padding:0}
+a{color:inherit;text-underline-offset:4px}:focus-visible{outline:3px solid var(--teal);outline-offset:3px;border-radius:6px}
+:root[data-lang=tr] [lang=en],:root[data-lang=en] [lang=tr]{display:none!important}
+.w{max-width:1120px;margin:auto;padding-inline:24px}section{padding-block:clamp(64px,9vw,112px)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{position:sticky;top:0;z-index:2;background:var(--sky)}header .w{display:flex;align-items:center;gap:28px;min-height:68px}
+header a{text-decoration:none;padding-block:10px}header a:hover{text-decoration:underline}.name{font:22px Marcellus,Georgia,serif;margin-right:auto}
+.langs{display:flex;background:var(--white);border-radius:99px;padding:3px}.langs button{font:700 15px Mulish,sans-serif;color:var(--soft);background:none;border:0;border-radius:99px;min-width:46px;min-height:40px;cursor:pointer}
+.langs button[aria-pressed=true]{background:var(--ink);color:#fff}header nav{display:flex;gap:26px}@media(max-width:760px){header nav{display:none}}
+</style>
+<header><div class="w"><a class="name" href="#top">Sude Emik</a>
+<nav aria-label="Menu"><a href="#work"><span lang="tr">28 ülke</span><span lang="en">28 countries</span></a><a href="#experience"><span lang="tr">Deneyim</span><span lang="en">Experience</span></a><a href="#projects"><span lang="tr">Projeler</span><span lang="en">Projects</span></a><a href="#contact"><span lang="tr">İletişim</span><span lang="en">Contact</span></a></nav>
+<div class="langs" role="group" aria-label="Dil / Language"><button type="button" id="b-tr" aria-label="Türkçe">TR</button><button type="button" id="b-en" aria-label="English">EN</button></div></div></header>
+<main id="top">
+<style>
+.hero{background:var(--sky);padding-block:clamp(28px,5vw,64px) 0}.hero .w{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.85fr);gap:clamp(28px,6vw,88px);align-items:center}
+h1{font-size:clamp(38px,5.4vw,60px);line-height:1.08}.lead{font-size:19px;margin-top:24px;max-width:33em;color:var(--soft)}
+.act{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px;padding-bottom:40px}.btn{display:inline-flex;align-items:center;min-height:50px;padding:0 26px;border-radius:99px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700}.btn:hover{background:var(--teal)}.btn.alt{background:var(--white);color:var(--ink)}.btn.alt:hover{background:var(--aqua)}
+.arch{align-self:end;background:#fff;border-radius:999px 999px 0 0;overflow:hidden;aspect-ratio:4/5;width:100%;max-width:400px;justify-self:end}.arch img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 100%}
+@media(max-width:760px){.hero .w{grid-template-columns:minmax(0,1fr)}.arch{max-width:290px;justify-self:center}.act{padding-bottom:8px}}
+</style>
+<section class="hero"><div class="w"><div>
+<h1><span lang="tr">Yazılımı da, arkasındaki işi de anlıyorum.</span><span lang="en">I understand the software and the business behind it.</span></h1>
+<p class="lead"><span lang="tr">Ben Sude Emik, bilgisayar mühendisiyim. Beko Corporate’te şirket genelinde kullanılan İK ve finans uygulamalarını geliştiriyor, ekibimin Scrum Master’lığını yapıyorum. Bir sorunun nasıl çözüleceği kadar neden çözülmesi gerektiğini de sorarım.</span><span lang="en">I’m Sude Emik, a computer engineer. At Beko Corporate I develop HR and finance applications used across the company and serve as my team’s Scrum Master. I ask why a problem should be solved, not only how.</span></p>
+<div class="act"><a class="btn" lang="tr" href="Sude_Emik_CV_TR.pdf" download>CV’mi indir</a><a class="btn" lang="en" href="Sude_Emik_CV_EN.pdf" download>Download my CV</a><a class="btn alt" href="#contact"><span lang="tr">Bana ulaş</span><span lang="en">Get in touch</span></a></div></div>
+<div class="arch"><img src="sude-emik.jpg" width="900" height="1154" alt="Sude Emik"></div></div></section>
+<style>
+#work{background:var(--aqua)}#work .w{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(36px,7vw,96px);align-items:center}
+#work h2+p{margin-top:20px;font-size:19px}.steps{margin-top:30px;display:grid;gap:22px}.steps dt{font-weight:800}.steps dd{color:var(--soft)}
+figure{margin:0}.grid{display:grid;grid-template-columns:repeat(7,1fr);gap:clamp(8px,1.2vw,14px)}.grid i{aspect-ratio:3/4;display:flex;align-items:flex-end}.grid i::before{content:"";width:100%;height:100%;border-radius:99px 99px 4px 4px;background:var(--teal);transition:height .5s,background .5s,border-radius .5s;transition-delay:calc(var(--n)*22ms)}
+.old .grid i::before{height:var(--h);background:var(--c);border-radius:4px}.base{margin-top:clamp(10px,1.4vw,16px);background:var(--ink);color:#fff;border-radius:6px;padding:15px 18px;text-align:center;font-weight:700;transition:background .5s,color .5s}.old .base{background:none;color:var(--ink);box-shadow:inset 0 0 0 2px var(--teal)}
+.sw{display:flex;gap:4px;background:var(--white);border-radius:99px;padding:4px;width:max-content;margin-bottom:22px}.sw button{font:700 16px Mulish,sans-serif;color:var(--soft);background:none;border:0;border-radius:99px;min-height:44px;padding:0 22px;cursor:pointer}.sw button[aria-pressed=true]{background:var(--teal);color:#fff}
+figcaption{margin-top:14px;color:var(--soft);font-size:15px;min-height:3.2em}:root .old .aft,:root figure:not(.old) .bef{display:none}
+@media(max-width:760px){#work .w{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="work"><div class="w"><div>
+<h2><span lang="tr">28 ülkeye geçişi sahiplendim ve canlıya aldım</span><span lang="en">I owned the move to 28 countries and took it live</span></h2>
+<p><span lang="tr">Kariyerimde en gurur duyduğum iş: bir İK self-servis uygulamasının 28 ülkeye geçişi. Süreci tasarımdan canlıya geçişe kadar yürüttüm.</span><span lang="en">The work I’m proudest of: moving an HR self-service application to 28 countries. I carried it from design to go-live.</span></p>
+<dl class="steps">
+<div><dt><span lang="tr">Sorun</span><span lang="en">The problem</span></dt><dd><span lang="tr">Her ülkenin dili ve kuralları farklıydı ve bu farklar doğrudan kodun içine yazılmıştı.</span><span lang="en">Every country had its own language and rules, and those differences were written directly into the code.</span></dd></div>
+<div><dt><span lang="tr">Yaklaşımım</span><span lang="en">My approach</span></dt><dd><span lang="tr">Koda gömülü koşulları kaldırdım. Ülke ve dil eşleştirmesini veritabanından yönetilen tek bir yapıda topladım, veri erişim katmanını buna göre düzenledim.</span><span lang="en">I removed the hard-coded conditions, brought country and language mapping into one database-driven structure, and reworked the data access layer around it.</span></dd></div>
+<div><dt><span lang="tr">Sonuç</span><span lang="en">The result</span></dt><dd><span lang="tr">Uygulama 28 ülkede. Ülkeye özgü davranışlar artık kod değiştirmeden yönetilebiliyor.</span><span lang="en">The application is in 28 countries, and country-specific behavior can now be managed without changing code.</span></dd></div></dl></div>
+<figure id="fig"><div class="sw" role="group"><button type="button" id="b-old" aria-pressed="false"><span lang="tr">Önce</span><span lang="en">Before</span></button><button type="button" id="b-new" aria-pressed="true"><span lang="tr">Sonra</span><span lang="en">After</span></button></div><div class="grid" aria-hidden="true"><i style="--n:0;--h:62%;--c:#7cc3cf"></i><i style="--n:1;--h:94%;--c:#8fcbe0"></i><i style="--n:2;--h:100%;--c:#a3d5dc"></i><i style="--n:3;--h:88%;--c:#b9dfe6"></i><i style="--n:4;--h:80%;--c:#5fb0bf"></i><i style="--n:5;--h:68%;--c:#7cc3cf"></i><i style="--n:6;--h:74%;--c:#8fcbe0"></i><i style="--n:7;--h:88%;--c:#5fb0bf"></i><i style="--n:8;--h:80%;--c:#7cc3cf"></i><i style="--n:9;--h:68%;--c:#8fcbe0"></i><i style="--n:10;--h:74%;--c:#a3d5dc"></i><i style="--n:11;--h:62%;--c:#b9dfe6"></i><i style="--n:12;--h:94%;--c:#5fb0bf"></i><i style="--n:13;--h:100%;--c:#7cc3cf"></i><i style="--n:14;--h:74%;--c:#b9dfe6"></i><i style="--n:15;--h:62%;--c:#5fb0bf"></i><i style="--n:16;--h:94%;--c:#7cc3cf"></i><i style="--n:17;--h:100%;--c:#8fcbe0"></i><i style="--n:18;--h:88%;--c:#a3d5dc"></i><i style="--n:19;--h:80%;--c:#b9dfe6"></i><i style="--n:20;--h:68%;--c:#5fb0bf"></i><i style="--n:21;--h:100%;--c:#a3d5dc"></i><i style="--n:22;--h:88%;--c:#b9dfe6"></i><i style="--n:23;--h:80%;--c:#5fb0bf"></i><i style="--n:24;--h:68%;--c:#7cc3cf"></i><i style="--n:25;--h:74%;--c:#8fcbe0"></i><i style="--n:26;--h:62%;--c:#a3d5dc"></i><i style="--n:27;--h:94%;--c:#b9dfe6"></i></div><p class="base"><span class="bef"><span lang="tr">Kurallar kodun içinde</span><span lang="en">Rules inside the code</span></span><span class="aft"><span lang="tr">Tek yapılandırma</span><span lang="en">One configuration</span></span></p><figcaption><span class="bef"><span lang="tr">Her ülkenin farkı kodun içindeydi. Her değişiklik kod demekti.</span><span lang="en">Each country’s differences lived in the code. Every change meant code.</span></span><span class="aft"><span lang="tr">Her kemer bir ülke. Hepsi aynı temelin üzerinde duruyor.</span><span lang="en">Each arch is a country. They all stand on the same foundation.</span></span></figcaption></figure></div></section>
+<style>
+.how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px clamp(28px,5vw,64px);margin-top:40px}.how p{margin-top:10px;color:var(--soft)}@media(max-width:760px){.how{grid-template-columns:minmax(0,1fr)}}
+.say{background:var(--ink);color:#fff}.say blockquote{margin:0;font:400 clamp(28px,4.4vw,48px)/1.2 Marcellus,Georgia,serif;max-width:22em;text-wrap:balance}
+</style>
+<section id="how"><div class="w"><h2><span lang="tr">Bir ekibe ne katarım</span><span lang="en">What I bring to a team</span></h2><div class="how">
+<div><h3><span lang="tr">Teknik temel</span><span lang="en">Technical foundation</span></h3><p><span lang="tr">API’ler, veritabanları ve entegrasyonlar arasında rahat hareket ederim. Hatanın hangi katmanda başladığını bulmayı severim.</span><span lang="en">I move comfortably between APIs, databases and integrations, and I enjoy finding the layer where a problem begins.</span></p></div>
+<div><h3><span lang="tr">İş bakışı</span><span lang="en">Business perspective</span></h3><p><span lang="tr">ERP, İK ve finans süreçlerinde çalıştığım için bir ekranın arkasında hangi işin yürüdüğünü bilirim. Karmaşık ihtiyaçları anlaşılır adımlara ayırırım.</span><span lang="en">Having worked on ERP, HR and finance processes, I know what business runs behind a screen. I break complex needs into clear steps.</span></p></div>
+<div><h3><span lang="tr">Sahiplenme</span><span lang="en">Ownership</span></h3><p><span lang="tr">Aldığım işi canlıya çıkana kadar takip ederim. Sprint planlamasından mentorluğa kadar ekibin ilerlemesinde de sorumluluk alırım.</span><span lang="en">I follow my work until it is live, and I share responsibility for the team’s progress, from sprint planning to mentoring.</span></p></div></div></div></section>
+<style>
+.tl{list-style:none;margin-top:48px}.tl>li{position:relative;display:grid;grid-template-columns:200px minmax(0,1fr);gap:6px 32px;padding:0 0 56px 56px}.tl>li::before{content:"";position:absolute;left:14px;top:14px;bottom:-14px;border-left:3px dotted #7cc3cf}.tl>li:last-child::before{display:none}.tl>li::after{content:"";position:absolute;left:7px;top:7px;width:17px;height:17px;border-radius:50%;background:var(--white);border:4px solid var(--teal)}.tl>li:first-child::after{display:none}.plane{position:absolute;left:-3px;top:-6px;width:37px;height:37px;fill:var(--teal);background:var(--white);z-index:1}
+.intro{margin-top:18px;font-size:19px;color:var(--soft);max-width:36em}.when{color:var(--soft)}.role{color:var(--teal);font-weight:700;margin-top:2px}.sum{margin-top:12px;max-width:62ch}.tl ul,.pr ul{margin-top:14px;padding-left:20px;max-width:64ch}.tl ul li,.pr ul li{margin-top:9px}#top ul li::marker{color:var(--teal)}.tech{color:var(--soft);font-size:15px;margin-top:14px}
+@media(max-width:760px){.tl>li{grid-template-columns:minmax(0,1fr);padding-left:46px}}
+</style>
+<section id="experience"><div class="w"><h2><span lang="tr">Rotam</span><span lang="en">My route</span></h2><p class="intro"><span lang="tr">Mühendisliğin yanında havacılık yönetimi okuyorum. Havacılıktan öğrendiğim şey yazılım için de geçerli: İyi bir iniş, iyi bir planla başlar.</span><span lang="en">Alongside engineering, I study aviation management. One thing it teaches applies to software too: a good landing starts with a good plan.</span></p><ol class="tl"><li><svg class="plane" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 16v-2l-8-5V3.500a1.500 1.500 0 0 0-3 0V9l-8 5v2l8-2.500V19l-2 1.500V22l3.500-1 3.500 1v-1.500L13 19v-5.500z"/></svg><p class="when"><span lang="tr">Nisan 2026 – devam ediyor</span><span lang="en">April 2026 – present</span></p><div><h3>Beko Corporate (Arçelik)</h3><p class="role">Junior Software Developer</p><p class="sum"><span lang="tr">Şirket genelinde kullanılan, SAP entegreli İK, finans ve iş akışı uygulamalarını geliştiriyorum. Bir özelliği React ekranından .NET API’sine ve SQL Server prosedürüne kadar tek başıma taşıyabiliyorum.</span><span lang="en">I develop SAP-integrated HR, finance and workflow applications used across the company. I can carry a feature on my own from the React screen through the .NET API to the SQL Server procedure.</span></p><ul><li><b><span lang="tr">28 ülkeye geçiş.</span><span lang="en">Move to 28 countries.</span></b> <span lang="tr">İK self-servis uygulamasının geçişini sahiplendim, tasarımdan canlıya kadar yürüttüm.</span><span lang="en">I owned the move of the HR self-service application and carried it from design to go-live.</span></li><li><b><span lang="tr">Monolitten mikroservise.</span><span lang="en">Monolith to microservices.</span></b> <span lang="tr">İzin kurallarını eski yapıdan çıkarıp bağımsız bir servise taşıyorum.</span><span lang="en">I am moving leave rules out of the legacy system into an independent service.</span></li><li><b><span lang="tr">İzin onay süreçleri.</span><span lang="en">Leave approvals.</span></b> <span lang="tr">Onay ekranına şirket, iş birimi ve ücret tipi filtrelerini ekledim; arayüz, API ve veritabanı katmanlarını birlikte geliştirdim.</span><span lang="en">I added company, business unit and wage type filters to the approval screen, building the interface, API and database layers together.</span></li><li><b><span lang="tr">Canlı ortam.</span><span lang="en">Production.</span></b> <span lang="tr">Finans ve İK süreçlerindeki hataların izini API’den veritabanına kadar sürüp kök nedenini çözüyorum.</span><span lang="en">I trace issues in finance and HR processes from the API down to the database and fix the root cause.</span></li><li><b><span lang="tr">Veri bakımı.</span><span lang="en">Data maintenance.</span></b> <span lang="tr">Ayrılan çalışanlardan kalan proje atamalarını temizleyen servisi geliştirdim.</span><span lang="en">I developed a service that cleans up project assignments left behind by departed employees.</span></li><li><b><span lang="tr">Ekip.</span><span lang="en">Team.</span></b> <span lang="tr">Scrum Master olarak sprint planlama ve takibini yürütüyorum. Bir stajyere mentorluk yaptım ve öğrenmesini kolaylaştıran teknik dokümanlar hazırladım.</span><span lang="en">As Scrum Master I run sprint planning and tracking. I mentored an intern and wrote technical documents to support their learning.</span></li></ul><p class="tech">C#, .NET, Minimal API, EF Core, Dapper, React, MUI, SQL Server, Azure DevOps</p></div></li><li><p class="when"><span lang="tr">Mart 2025 – Nisan 2026</span><span lang="en">March 2025 – April 2026</span></p><div><h3>Model Bilgi İşlem</h3><p class="role">Junior Software Developer</p><p class="sum"><span lang="tr">ERP, mobil ve web projelerinde hem geliştirme yaptım hem de müşterinin iş akışını yakından tanıdım.</span><span lang="en">I worked on ERP, mobile and web projects, both developing software and getting to know the client’s workflow closely.</span></p><ul><li><b><span lang="tr">Mobil ve web.</span><span lang="en">Mobile and web.</span></b> <span lang="tr">Figma tasarımlarını Flutter ile farklı ekranlara uyum sağlayan arayüzlere dönüştürdüm.</span><span lang="en">I turned Figma designs into responsive Flutter interfaces.</span></li><li><b><span lang="tr">Güvenli giriş.</span><span lang="en">Secure sign-in.</span></b> <span lang="tr">Tek kullanımlık kod ve token tabanlı kimlik doğrulama ile güvenli veri saklama üzerinde çalıştım.</span><span lang="en">I worked on one-time codes, token-based authentication and secure storage.</span></li><li><b><span lang="tr">ERP.</span><span lang="en">ERP.</span></b> <span lang="tr">.NET Core ve SQL Server tabanlı projelerde müşteri sorunlarını çözdüm, iş akışlarını sisteme uyarladım.</span><span lang="en">I resolved client issues on .NET Core and SQL Server projects and adapted workflows to the system.</span></li><li><b><span lang="tr">Anadil.</span><span lang="en">Anadil.</span></b> <span lang="tr">Şirketin C# tabanlı kendi diliyle yeni özellikler geliştirdim.</span><span lang="en">I built new features in the company’s own C#-based language.</span></li></ul><p class="tech">Flutter, Dart, .NET Core, SQL Server, REST API, Swagger, Figma</p></div></li><li><p class="when"><span lang="tr">Nisan – Eylül 2024</span><span lang="en">April – September 2024</span></p><div><h3>SoftTech</h3><p class="role"><span lang="tr">Yazılım Stajyeri</span><span lang="en">Software Intern</span></p><p class="sum"><span lang="tr">Plateau platformu için kullanıcı ekranları ve C# backend geliştirdim. Agile bir ekipte sprint döngüsünün tamamında yer aldım, proje yönetimini ve ekipler arası iletişimi içeriden gördüm.</span><span lang="en">I developed user screens and C# backend features for the Plateau platform. Taking part in the full sprint cycle of an Agile team, I saw project management and cross-team communication from the inside.</span></p><p class="tech">C#, .NET, JavaScript, SQL, Jira</p></div></li><li><p class="when"><span lang="tr">Temmuz – Ekim 2023</span><span lang="en">July – October 2023</span></p><div><h3>Infinidium Tech</h3><p class="role"><span lang="tr">Yazılım Stajyeri</span><span lang="en">Software Intern</span></p><p class="sum"><span lang="tr">Sunucusunu da kendim kurduğum, uçtan uca çalışan bir ticari otomasyon sitesi geliştirdim. Yapay zekâ ve derin öğrenme odaklı bir projede uluslararası bir ekiple İngilizce çalıştım.</span><span lang="en">I built a working commercial automation site and set up its server myself. I also worked in English with an international team on an AI and deep learning project.</span></p><p class="tech">C#, .NET MVC, SQL</p></div></li><li><p class="when"><span lang="tr">Haziran – Ağustos 2022</span><span lang="en">June – August 2022</span></p><div><h3>SoftTech</h3><p class="role"><span lang="tr">Yazılım Stajyeri</span><span lang="en">Software Intern</span></p><p class="sum"><span lang="tr">İlk stajım. Java eğitimi aldım, ardından bir bankacılık uygulamasının veritabanı okuma/yazma katmanını geliştirip sunucu ortamını yayına aldım.</span><span lang="en">My first internship. After Java training, I developed the database read/write layer of a banking application and deployed its server environment.</span></p><p class="tech">Java, REST API, SQL</p></div></li></ol></div></section>
+<style>
+#projects{background:var(--sky)}.pr{margin-top:28px}.pr article{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:10px clamp(28px,6vw,80px);padding-block:36px;border-top:2px solid #9fd2de}.pr h3{font-size:clamp(24px,2.6vw,30px)}.pr .sum{margin-top:0;font-size:19px;font-weight:600}.src{margin-top:10px;font-weight:700}.gh{margin-top:12px;font-weight:700}
+@media(max-width:760px){.pr article{grid-template-columns:minmax(0,1fr)}.pr .sum{margin-top:8px}}
+</style>
+<section id="projects"><div class="w"><h2><span lang="tr">Seçtiğim projeler</span><span lang="en">Selected projects</span></h2><div class="pr"><article><div><h3><span lang="tr">Ticari Otomasyon Sistemi</span><span lang="en">Commercial Automation System</span></h3><p class="tech">C#, ASP.NET MVC, Entity Framework, SQL Server, jQuery, 2024</p><p class="src"><a href="https://github.com/ssudemik/Asp.NETMvcOnlineTicariOtomasyon"><span lang="tr">Kaynak kodu</span><span lang="en">Source code</span></a></p></div><div><p class="sum"><span lang="tr">Bir işletmenin satıştan kargoya bütün gününü tek panelde toplayan web uygulaması.</span><span lang="en">A web application that brings a business’s whole day, from sale to shipment, into one panel.</span></p><ul><li><span lang="tr">Ürün, kategori, departman, çalışan, müşteri, satış, fatura ve kargo modülleri birbirine bağlı çalışıyor.</span><span lang="en">Product, category, department, employee, customer, sales, billing and shipping modules work together.</span></li><li><span lang="tr">Müşterinin kendi paneli var: siparişlerini görüyor, mesajlaşıyor, kargosunu takip ediyor.</span><span lang="en">Customers have their own panel where they see orders, exchange messages and track shipments.</span></li><li><span lang="tr">Her kargoya takip kodu üretiliyor, bu kod QR koda dönüştürülebiliyor.</span><span lang="en">Each shipment gets a tracking code that can be turned into a QR code.</span></li><li><span lang="tr">İstatistik ekranı günün satışlarını, kasayı ve kritik stoktaki ürünleri gösteriyor.</span><span lang="en">A statistics screen shows the day’s sales, total revenue and products running low.</span></li></ul></div></article><article><div><h3><span lang="tr">Randevu Sistemi</span><span lang="en">Appointment System</span></h3><p class="tech">C#, Windows Forms, EF Core, SQL Server, 2025</p><p class="src"><a href="https://github.com/ssudemik/RandevuProject_WinUI"><span lang="tr">Kaynak kodu</span><span lang="en">Source code</span></a></p></div><div><p class="sum"><span lang="tr">Aynı doktora aynı saatte iki randevu verilmesini engelleyen masaüstü uygulaması.</span><span lang="en">A desktop application that prevents double-booking a doctor.</span></p><ul><li><span lang="tr">Kayıttan önce seçilen saat, doktorun mevcut randevularıyla karşılaştırılıyor.</span><span lang="en">Before saving, the chosen time is compared with the doctor’s existing appointments.</span></li><li><span lang="tr">Bitiş saati otomatik hesaplanıyor, kayıt transaction içinde yapılıyor.</span><span lang="en">The end time is calculated automatically and the record is saved in a transaction.</span></li><li><span lang="tr">Var olan bir veritabanından yola çıkarak (DB First) katmanlı geliştirdim.</span><span lang="en">I built it in layers, starting from an existing database (DB First).</span></li></ul></div></article><article><div><h3><span lang="tr">Satış ve Stok Yönetimi</span><span lang="en">Sales and Stock Management</span></h3><p class="tech">C#, .NET 8, Razor Pages, EF Core, SQL Server, 2024</p><p class="src"><a href="https://github.com/ssudemik/RazorPageDeneme"><span lang="tr">Kaynak kodu</span><span lang="en">Source code</span></a></p></div><div><p class="sum"><span lang="tr">Satış ile stoğu birbirine bağlayan bir yönetim sistemi.</span><span lang="en">A management system that ties sales and stock together.</span></p><ul><li><span lang="tr">Ürün sayfasından satış yapılırken stok kontrol ediliyor; yetersizse işlem durduruluyor, yeterliyse stok düşülüyor.</span><span lang="en">Selling from the product page checks stock first: the sale stops if there isn’t enough, otherwise stock is reduced.</span></li><li><span lang="tr">Ürün seçildiğinde fiyat, sayfa yenilenmeden ekrana geliyor.</span><span lang="en">When a product is selected, its price appears without reloading the page.</span></li><li><span lang="tr">Ürün ve müşteri kayıtları eklenip güncellenebiliyor.</span><span lang="en">Product and customer records can be added and updated.</span></li></ul></div></article><article><div><h3><span lang="tr">Nabız Ölçer</span><span lang="en">Heart Rate Monitor</span></h3><p class="tech">ESP32, C++, Pulse Sensor, Blynk, 2023</p></div><div><p class="sum"><span lang="tr">Parmak ucundaki nabzı telefona taşıyan IoT prototipi.</span><span lang="en">An IoT prototype that carries a pulse from fingertip to phone.</span></p><ul><li><span lang="tr">Pulse Sensor’den gelen sinyali ESP32 okuyup dakikadaki atım sayısına çeviriyor.</span><span lang="en">An ESP32 reads the Pulse Sensor signal and converts it to beats per minute.</span></li><li><span lang="tr">Değer Wi-Fi üzerinden Blynk’e gidiyor ve telefonda canlı izleniyor.</span><span lang="en">The value travels over Wi-Fi to Blynk and is followed live on a phone.</span></li></ul></div></article><article><div><h3><span lang="tr">Arıza Fotoğraf Uygulaması</span><span lang="en">Fault Photo App</span></h3><p class="tech">Flutter, Dart, 2025</p></div><div><p class="sum"><span lang="tr">Arızayı yerinde fotoğraflayıp kaydı görselle desteklemek için tasarlanmış mobil ekran.</span><span lang="en">A mobile screen designed for photographing a fault on the spot.</span></p><ul><li><span lang="tr">Fotoğraf kameradan çekilebiliyor veya galeriden seçilebiliyor, boyutu otomatik küçültülüyor.</span><span lang="en">Photos can be taken with the camera or picked from the gallery and are resized automatically.</span></li><li><span lang="tr">Izgara, ekran genişliğine göre iki, üç veya dört sütuna geçiyor.</span><span lang="en">The grid switches between two, three and four columns depending on screen width.</span></li></ul></div></article></div><p class="gh"><a href="https://github.com/ssudemik"><span lang="tr">GitHub’da tüm projelerim</span><span lang="en">All my projects on GitHub</span></a></p></div></section>
+<section class="say"><div class="w"><blockquote><span lang="tr">Bir çözümü geliştirmeyi bilmek değerlidir. Neyin, neden geliştirileceğini bilmek onu işe yarar kılar.</span><span lang="en">Knowing how to build a solution is valuable. Knowing what to build, and why, is what makes it useful.</span></blockquote></div></section>
+<style>
+.two{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.9fr);gap:56px clamp(36px,7vw,96px)}.sk{margin-top:32px;display:grid;gap:18px}dt{font-weight:800}.sk dd,.ed p{color:var(--soft)}.ed h3{margin-top:26px;font-size:21px}.ed h2+h3{margin-top:32px}.ed .off{margin-top:52px}.ed .off+p{margin-top:18px}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="skills"><div class="w two"><div><h2><span lang="tr">Kullandığım teknolojiler</span><span lang="en">What I work with</span></h2><dl class="sk"><div><dt><span lang="tr">Backend</span><span lang="en">Backend</span></dt><dd>C#, .NET / .NET Core, Minimal API, ASP.NET MVC, REST API, EF Core, Dapper</dd></div><div><dt><span lang="tr">Frontend ve mobil</span><span lang="en">Frontend and mobile</span></dt><dd>React, MUI, JavaScript, HTML/CSS, Flutter, Dart</dd></div><div><dt><span lang="tr">Veritabanı</span><span lang="en">Database</span></dt><dd>SQL Server, T-SQL, stored procedures, triggers</dd></div><div><dt><span lang="tr">Kurumsal sistemler</span><span lang="en">Enterprise systems</span></dt><dd><span lang="tr">SAP entegrasyonları, MuleSoft API, AgilePoint, ERP süreçleri</span><span lang="en">SAP integrations, MuleSoft APIs, AgilePoint, ERP processes</span></dd></div><div><dt><span lang="tr">Araçlar ve yöntem</span><span lang="en">Tools and methods</span></dt><dd>Git, Azure DevOps, CI/CD, Docker, Application Insights, Jira, Agile / Scrum</dd></div><div><dt><span lang="tr">Diller</span><span lang="en">Languages</span></dt><dd><span lang="tr">Türkçe (ana dil), İngilizce (B2), Korece (A1)</span><span lang="en">Turkish (native), English (B2), Korean (A1)</span></dd></div></dl></div>
+<div class="ed"><h2><span lang="tr">Eğitim</span><span lang="en">Education</span></h2>
+<h3><span lang="tr">Fenerbahçe Üniversitesi</span><span lang="en">Fenerbahçe University</span></h3><p><span lang="tr">Bilgisayar Mühendisliği, 2020 – 2024</span><span lang="en">B.Sc. Computer Engineering, 2020 – 2024</span></p>
+<h3><span lang="tr">Anadolu Üniversitesi</span><span lang="en">Anadolu University</span></h3><p><span lang="tr">Havacılık Yönetimi, 2024 – devam ediyor</span><span lang="en">Aviation Management, 2024 – present</span></p>
+<h3>Edu4Tech</h3><p><span lang="tr">Burslu C# / .NET eğitim programı, 2025</span><span lang="en">C# / .NET training program on scholarship, 2025</span></p>
+<h3>Google Developer Student Club</h3><p><span lang="tr">Core Team üyesi, 2021 – 2023. Teknoloji etkinlikleri düzenledim ve tasarımlarını hazırladım.</span><span lang="en">Core Team member, 2021 – 2023. I organized tech events and created their visual design.</span></p><h2 class="off"><span lang="tr">Ekrandan uzakta</span><span lang="en">Away from the screen</span></h2><p><span lang="tr">Eskiz çiziyor, mitoloji ve psikoloji okuyor, Korece öğreniyorum. İlk kelimem kolaydı: 안녕하세요, merhaba.</span><span lang="en">I sketch, read about mythology and psychology, and I’m learning Korean. The first word was easy: 안녕하세요, hello.</span></p></div></div></section>
+</main>
+<style>
+footer{background:var(--teal);color:#fff;padding-block:clamp(60px,8vw,96px)}footer p{margin-top:18px;max-width:36em;color:#e3f6f8}footer ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px 34px;margin-top:30px}footer li a{display:inline-block;padding-block:10px;font-weight:700}footer a:hover{color:var(--aqua)}footer :focus-visible{outline-color:var(--aqua)}
+</style>
+<footer id="contact"><div class="w"><h2><span lang="tr">Sıradaki rotayı birlikte çizelim</span><span lang="en">Let’s plot the next route together</span></h2>
+<p><span lang="tr">Yazılım geliştirici pozisyonları ve yeni projeler için bana e-posta veya LinkedIn üzerinden ulaşabilirsiniz.</span><span lang="en">For software developer roles and new projects, reach me by email or on LinkedIn.</span></p>
+<ul><li><a href="mailto:sudeemik23@gmail.com">sudeemik23@gmail.com</a></li><li><a href="https://www.linkedin.com/in/sude-emik-927935208/">LinkedIn</a></li><li><a href="https://github.com/ssudemik">GitHub</a></li></ul></div></footer>
+<script>{
+const root=document.documentElement,B={tr:document.getElementById('b-tr'),en:document.getElementById('b-en')};
+function set(l,save){root.lang=root.dataset.lang=l;for(const k in B)B[k].setAttribute('aria-pressed',k===l);if(save)try{localStorage.setItem('lang',l)}catch(e){}}
+const fromHash=()=>{const h=location.hash.slice(1);return h==='tr'||h==='en'?h:null};
+let saved=null;try{saved=localStorage.getItem('lang')}catch(e){}
+set(fromHash()||(saved==='tr'||saved==='en'?saved:(navigator.language||'tr').toLowerCase().startsWith('tr')?'tr':'en'));
+const F=document.getElementById('fig'),O=document.getElementById('b-old'),N=document.getElementById('b-new');function fig(o){F.classList.toggle('old',o);O.setAttribute('aria-pressed',o);N.setAttribute('aria-pressed',!o)}O.addEventListener('click',()=>fig(true));N.addEventListener('click',()=>fig(false));
+if('IntersectionObserver'in window&&!matchMedia('(prefers-reduced-motion:reduce)').matches){fig(true);let used=false;for(const x of[O,N])x.addEventListener('click',()=>used=true);const io=new IntersectionObserver(e=>{if(e[0].isIntersecting){io.disconnect();setTimeout(()=>used||fig(false),1400)}},{threshold:.6});io.observe(F)}
+for(const k in B)B[k].addEventListener('click',()=>set(k,true));
+addEventListener('hashchange',()=>{const l=fromHash();if(l)set(l,true)});
+}</script></body></html>
